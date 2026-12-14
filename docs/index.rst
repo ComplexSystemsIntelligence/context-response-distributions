@@ -26,6 +26,8 @@ generators from three model families, and compares 45 baseline and context cloud
    Compactness of a response cloud is therefore not a proxy for the usefulness of the answers.</p>
    </div>
 
+Data and code are archived on Zenodo: `doi:10.5281/zenodo.25177185 <https://doi.org/10.5281/zenodo.25177185>`_.
+
 .. code-block:: bash
 
    pip install git+https://github.com/ComplexSystemsIntelligence/context-response-distributions

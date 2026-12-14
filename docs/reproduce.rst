@@ -13,6 +13,8 @@ shown. It runs locally or in Google Colab, where its first cell fetches the data
    :target: https://colab.research.google.com/github/ComplexSystemsIntelligence/context-response-distributions/blob/main/notebooks/context_response_distributions.ipynb
    :alt: Open in Colab
 
+The archived release is `doi:10.5281/zenodo.25177185 <https://doi.org/10.5281/zenodo.25177185>`_.
+
 A full run (2000 permutations and 2000 bootstrap replicates per comparison) takes about ten
 minutes on a laptop. No model API is called.
 

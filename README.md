@@ -4,6 +4,7 @@
 
 [![tests](https://github.com/ComplexSystemsIntelligence/context-response-distributions/actions/workflows/tests.yml/badge.svg)](https://github.com/ComplexSystemsIntelligence/context-response-distributions/actions/workflows/tests.yml)
 [![docs](https://img.shields.io/badge/docs-method%20%2B%20gallery-285780)](https://complexsystemsintelligence.github.io/context-response-distributions)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25177185.svg)](https://doi.org/10.5281/zenodo.25177185)
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ComplexSystemsIntelligence/context-response-distributions/blob/main/notebooks/context_response_distributions.ipynb)
 [![code: MIT](https://img.shields.io/badge/code-MIT-009E73.svg)](LICENSE)
 [![data: CC BY 4.0](https://img.shields.io/badge/data-CC%20BY%204.0-D55E00.svg)](https://creativecommons.org/licenses/by/4.0/)
@@ -138,5 +139,5 @@ Process Engineering Research Group.
 
 ## Citation and licence
 
-Please cite the article and this repository ([`CITATION.cff`](CITATION.cff)). Code: MIT. Data: CC BY 4.0;
+Please cite the article and the archived release of this repository, https://doi.org/10.5281/zenodo.25177185 ([`CITATION.cff`](CITATION.cff)). Code: MIT. Data: CC BY 4.0;
 the model outputs are shared for research reproducibility.

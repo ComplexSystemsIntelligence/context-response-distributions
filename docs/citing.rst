@@ -9,10 +9,11 @@ If you use the method, the package or the data, please cite the article and the 
    Analysis of Response Distributions. Journal of Intelligent Information Systems (2026).
 
    J. Abonyi, B. Nagy, Z. Süle. ctxdist: data and code for "How context shapes LLM
-   recommendations", version 1.0.0 (2026).
-   https://github.com/ComplexSystemsIntelligence/context-response-distributions
+   recommendations", version 1.0.0. Zenodo (2026). https://doi.org/10.5281/zenodo.25177185
 
-``CITATION.cff`` in the repository holds the machine-readable citation.
+The concept DOI `10.5281/zenodo.25177185 <https://doi.org/10.5281/zenodo.25177185>`_ always resolves to the newest archived version;
+version 1.0.0 is `10.5281/zenodo.25177186 <https://doi.org/10.5281/zenodo.25177186>`_. ``CITATION.cff`` in the
+repository holds the machine-readable citation.
 
 Authors
 -------

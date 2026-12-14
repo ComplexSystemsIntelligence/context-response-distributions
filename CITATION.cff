@@ -16,6 +16,14 @@ authors:
 version: 1.0.0
 date-released: 2026-12-14
 license: MIT
+doi: 10.5281/zenodo.25177185
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25177185
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25177186
+    description: "Version 1.0.0"
 repository-code: "https://github.com/ComplexSystemsIntelligence/context-response-distributions"
 url: "https://complexsystemsintelligence.github.io/context-response-distributions"
 keywords:
