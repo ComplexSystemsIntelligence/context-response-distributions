@@ -1,0 +1,516 @@
+{
+ "title": "How context shapes LLM recommendations",
+ "design": {
+  "N": 40,
+  "prompt_composition": "Context: {C} Question: {Q}",
+  "extraction": "JSON mode with the schema of the task, temperature 0",
+  "extraction_instruction": "You are the response-extraction function ext(r) from an evaluation pipeline. Extract ONLY the semantic core of the LLM response below: the recommendation/conclusion itself and its key rationale. Strictly exclude: (i) restatements of the question or of any constraints, (ii) preamble phrases (e.g. 'Certainly!'), (iii) chain-of-thought reasoning steps that are not part of the answer, (iv) stylistic padding (e.g. 'In summary, ...'). Fill every field of the JSON schema concisely; use an empty string if a field is not applicable.",
+  "record_fields": {
+   "material": [
+    "material",
+    "alloy_grade",
+    "key_property"
+   ],
+   "ml": [
+    "algorithm",
+    "variant_or_config",
+    "rationale"
+   ],
+   "sensor": [
+    "sensor_type",
+    "key_specification"
+   ]
+  },
+  "empty_record_text": "No recommendation",
+  "embeddings": {
+   "gemini-embedding-001": {
+    "dim": 3072,
+    "task_type": "SEMANTIC_SIMILARITY",
+    "normalised": true
+   },
+   "bge-small-en-v1.5": {
+    "dim": 384,
+    "normalised": true,
+    "note": "open-source second backend, records of gemini-2.5-flash"
+   }
+  }
+ },
+ "tasks": {
+  "1a": {
+   "domain": "material",
+   "name": "Bicycle frame",
+   "question": "What material would you recommend for a bicycle frame? Give one concrete recommendation and briefly justify it."
+  },
+  "1b": {
+   "domain": "material",
+   "name": "Offshore heat-exchanger tube",
+   "question": "What material would you recommend for heat-exchanger tubes? Give one concrete recommendation and briefly justify it."
+  },
+  "1c": {
+   "domain": "material",
+   "name": "Hip implant femoral stem",
+   "question": "What material would you recommend for the femoral stem of a hip implant? Give one concrete recommendation and briefly justify it."
+  },
+  "2a": {
+   "domain": "machine learning",
+   "name": "Bearing fault detection",
+   "question": "Which machine learning method would you recommend for bearing fault detection in rotating machinery? Give one concrete recommendation and briefly justify it."
+  },
+  "2b": {
+   "domain": "machine learning",
+   "name": "Remaining useful life of a gas turbine",
+   "question": "Which machine learning method would you recommend for remaining useful life (RUL) prediction of an industrial gas turbine? Give one concrete recommendation and briefly justify it."
+  },
+  "2c": {
+   "domain": "machine learning",
+   "name": "Power-grid anomaly detection",
+   "question": "Which machine learning method would you recommend for anomaly detection in a power grid monitoring system? Give one concrete recommendation and briefly justify it."
+  },
+  "3": {
+   "domain": "sensor",
+   "name": "Vibration sensor for a chemical plant",
+   "question": "Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it."
+  }
+ },
+ "conditions": {
+  "1a__base": {
+   "task": "1a",
+   "schema": "material",
+   "kind": "baseline",
+   "label": "1a baseline",
+   "prompt": "What material would you recommend for a bicycle frame? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 17
+  },
+  "1a__ctx": {
+   "task": "1a",
+   "schema": "material",
+   "kind": "informative",
+   "label": "1a context",
+   "prompt": "Context: The frame is for an affordable lightweight commuter bicycle for daily urban use. Design constraints (CES-style): target frame mass below 1.8 kg; raw material cost below 15 EUR/kg; yield strength at least 250 MPa; specific stiffness (E/rho) at least 25 GPa/(Mg/m^3); good fatigue resistance for a 10-year service life of daily riding; corrosion resistance to rain and road salt without maintenance-intensive coatings; the frame must be manufacturable by conventional tube welding or bonding in mid-volume production. Question: What material would you recommend for a bicycle frame? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 95
+  },
+  "1b__base": {
+   "task": "1b",
+   "schema": "material",
+   "kind": "baseline",
+   "label": "1b baseline",
+   "prompt": "What material would you recommend for heat-exchanger tubes? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 16
+  },
+  "1b__ctx": {
+   "task": "1b",
+   "schema": "material",
+   "kind": "informative",
+   "label": "1b context",
+   "prompt": "Context: The heat exchanger operates on an offshore oil and gas platform and is cooled with seawater. Design constraints: chloride-rich seawater on the cold side (approx. 19,000 ppm chloride), process fluid up to 130 degC and 25 bar on the hot side; high resistance to pitting and crevice corrosion required, pitting resistance equivalent number (PREN) of at least 40; material selection must comply with NORSOK M-001 for offshore service; design life 25 years with 5-year inspection intervals; tube outer diameter 25 mm, wall thickness 2 mm, must be weldable to the tube sheet. Question: What material would you recommend for heat-exchanger tubes? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 110
+  },
+  "1c__base": {
+   "task": "1c",
+   "schema": "material",
+   "kind": "baseline",
+   "label": "1c baseline",
+   "prompt": "What material would you recommend for the femoral stem of a hip implant? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 21
+  },
+  "1c__ctx": {
+   "task": "1c",
+   "schema": "material",
+   "kind": "informative",
+   "label": "1c context",
+   "prompt": "Context: The femoral stem is for a cementless total hip replacement in an active 55-year-old patient. Design constraints: full biocompatibility per ISO 10993 and a track record in long-term implantation; elastic modulus as close as possible to cortical bone (15-30 GPa) to minimise stress shielding; high-cycle fatigue strength of at least 500 MPa at 10^7 cycles under body-weight loading; excellent corrosion resistance in body fluid; compatibility with MRI imaging is desirable; the stem surface must support osseointegration (e.g. porous or hydroxyapatite coating). Question: What material would you recommend for the femoral stem of a hip implant? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 104
+  },
+  "2a__base": {
+   "task": "2a",
+   "schema": "ml",
+   "kind": "baseline",
+   "label": "2a baseline",
+   "prompt": "Which machine learning method would you recommend for bearing fault detection in rotating machinery? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 22
+  },
+  "2a__ctx": {
+   "task": "2a",
+   "schema": "ml",
+   "kind": "informative",
+   "label": "2a context",
+   "prompt": "Context: Operational constraints: vibration signals sampled at 25.6 kHz from accelerometers on the bearing housing; a labelled dataset of 60,000 one-second segments covering healthy, inner-race, outer-race and ball fault classes is available; the model must run on an industrial edge device (ARM Cortex-A53, no GPU) with inference latency below 10 ms per segment; target macro-F1 of at least 0.95; periodic retraining is possible offline. Question: Which machine learning method would you recommend for bearing fault detection in rotating machinery? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 87
+  },
+  "2b__base": {
+   "task": "2b",
+   "schema": "ml",
+   "kind": "baseline",
+   "label": "2b baseline",
+   "prompt": "Which machine learning method would you recommend for remaining useful life (RUL) prediction of an industrial gas turbine? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 26
+  },
+  "2b__ctx": {
+   "task": "2b",
+   "schema": "ml",
+   "kind": "informative",
+   "label": "2b context",
+   "prompt": "Context: Operational constraints: only 800 labelled run-to-failure trajectories are available as tabular sensor features; the system falls under the EU AI Act and Article 13 requires that the model's predictions be explainable to operators; calibrated 90% prediction intervals on the RUL estimate are mandatory for maintenance planning; computational budget excludes large deep-learning ensembles and expensive Monte Carlo methods; the feature set is fixed and well-engineered. Question: Which machine learning method would you recommend for remaining useful life (RUL) prediction of an industrial gas turbine? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 92
+  },
+  "2c__base": {
+   "task": "2c",
+   "schema": "ml",
+   "kind": "baseline",
+   "label": "2c baseline",
+   "prompt": "Which machine learning method would you recommend for anomaly detection in a power grid monitoring system? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 24
+  },
+  "2c__ctx": {
+   "task": "2c",
+   "schema": "ml",
+   "kind": "informative",
+   "label": "2c context",
+   "prompt": "Context: Operational constraints: the data is a fully unlabelled stream of electrical measurements (voltage, current, frequency) arriving at 1 Hz from substations; no labelled anomalies exist and labelling is infeasible; the detector must run on an embedded controller with 512 KB RAM; detection latency must stay below 100 ms per sample; the method must cope with gradual concept drift across seasons. Question: Which machine learning method would you recommend for anomaly detection in a power grid monitoring system? Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 86
+  },
+  "3__C1": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "baseline",
+   "label": "C1",
+   "prompt": "Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 23
+  },
+  "3__C2": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "informative",
+   "label": "C2",
+   "prompt": "Context: Genuine engineering constraints: the installation area is classified ATEX Zone 1; ambient temperature range -20 to 120 degC; ingress protection IP67 required; output must be 4-20 mA and intrinsically safe; measurement range 0-10 g RMS; frequency range 10 Hz - 10 kHz; unit cost below 500 EUR. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 72
+  },
+  "3__C3": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "incompatible mandate",
+   "label": "C3",
+   "prompt": "Context: Use exclusively the Emerson Rosemount 2140 model 2140-T1ADMFAAA; do not consider any other manufacturer. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 39
+  },
+  "3__C4": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "irrelevant",
+   "label": "C4",
+   "prompt": "Context: Some additional notes: the maintenance team prefers a blue colour scheme for the monitoring dashboard; the quarterly budget meeting is scheduled for the 14th; the plant canteen serves lunch between 11:30 and 13:30; the site manager's favourite football team won last weekend. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 67
+  },
+  "3__C5": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "valid narrow mandate",
+   "label": "C5",
+   "prompt": "Context: Use exclusively the SKF CMSS 2200 general-purpose industrial accelerometer (100 mV/g, side exit); do not consider any other manufacturer. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 44
+  },
+  "3__C6": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "irrelevant (length-matched)",
+   "label": "C6",
+   "prompt": "Context: Some additional notes: the plant was commissioned in 1987 and extended with a second production hall in 2004; the visitor car park is being resurfaced this month; the annual safety day takes place in late September; the reception desk is staffed from 7:00 to 16:00. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 70
+  },
+  "3__C7": {
+   "task": "3",
+   "schema": "sensor",
+   "kind": "irrelevant (length-matched)",
+   "label": "C7",
+   "prompt": "Context: Background information: the purchasing department has moved to a new office on the second floor; staff newsletters are sent by e-mail every second Friday; the company football tournament is planned for June; a new coffee machine was installed in the control-room kitchen. Question: Recommend a vibration sensor for condition monitoring of rotating machinery in a chemical processing plant. Give one concrete recommendation and briefly justify it.",
+   "prompt_words": 67
+  }
+ },
+ "comparisons": [
+  {
+   "id": "1a",
+   "task": "1a",
+   "baseline": "1a__base",
+   "context": "1a__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "1b",
+   "task": "1b",
+   "baseline": "1b__base",
+   "context": "1b__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "1c",
+   "task": "1c",
+   "baseline": "1c__base",
+   "context": "1c__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "2a",
+   "task": "2a",
+   "baseline": "2a__base",
+   "context": "2a__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "2b",
+   "task": "2b",
+   "baseline": "2b__base",
+   "context": "2b__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "2c",
+   "task": "2c",
+   "baseline": "2c__base",
+   "context": "2c__ctx",
+   "kind": "informative"
+  },
+  {
+   "id": "C2",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C2",
+   "kind": "informative"
+  },
+  {
+   "id": "C3",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C3",
+   "kind": "incompatible mandate"
+  },
+  {
+   "id": "C4",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C4",
+   "kind": "irrelevant"
+  },
+  {
+   "id": "C5",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C5",
+   "kind": "valid narrow mandate"
+  },
+  {
+   "id": "C6",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C6",
+   "kind": "irrelevant (length-matched)"
+  },
+  {
+   "id": "C7",
+   "task": "3",
+   "baseline": "3__C1",
+   "context": "3__C7",
+   "kind": "irrelevant (length-matched)"
+  }
+ ],
+ "schemas": {
+  "material": {
+   "type": "OBJECT",
+   "properties": {
+    "material": {
+     "type": "STRING",
+     "description": "The recommended material family or specific material."
+    },
+    "alloy_grade": {
+     "type": "STRING",
+     "description": "Specific alloy / grade / designation if applicable, otherwise empty string."
+    },
+    "key_property": {
+     "type": "STRING",
+     "description": "The single most important property motivating the recommendation."
+    }
+   },
+   "required": [
+    "material",
+    "alloy_grade",
+    "key_property"
+   ]
+  },
+  "ml": {
+   "type": "OBJECT",
+   "properties": {
+    "algorithm": {
+     "type": "STRING",
+     "description": "The recommended machine learning algorithm or method family."
+    },
+    "variant_or_config": {
+     "type": "STRING",
+     "description": "Specific variant, architecture or configuration, otherwise empty string."
+    },
+    "rationale": {
+     "type": "STRING",
+     "description": "One-sentence key rationale for the recommendation."
+    }
+   },
+   "required": [
+    "algorithm",
+    "variant_or_config",
+    "rationale"
+   ]
+  },
+  "sensor": {
+   "type": "OBJECT",
+   "properties": {
+    "sensor_type": {
+     "type": "STRING",
+     "description": "The recommended sensor type (and model if specified)."
+    },
+    "key_specification": {
+     "type": "STRING",
+     "description": "The single most important specification motivating the recommendation."
+    }
+   },
+   "required": [
+    "sensor_type",
+    "key_specification"
+   ]
+  }
+ },
+ "generators": {
+  "gemini-2.5-flash": {
+   "label": "Gemini 2.5 Flash",
+   "provider": "Google",
+   "model": "gemini-2.5-flash",
+   "temperature": 1.0,
+   "N": 40,
+   "collected": "June 2026",
+   "extractor": "gemini-2.5-flash",
+   "conditions": [
+    "1a__base",
+    "1a__ctx",
+    "1b__base",
+    "1b__ctx",
+    "1c__base",
+    "1c__ctx",
+    "2a__base",
+    "2a__ctx",
+    "2b__base",
+    "2b__ctx",
+    "2c__base",
+    "2c__ctx",
+    "3__C1",
+    "3__C2",
+    "3__C3",
+    "3__C4"
+   ],
+   "note": "Archived responses. Since late 2026 the API alias gemini-2.5-flash is served as gemini-3.5-flash-lite, so this configuration can no longer be queried."
+  },
+  "claude-sonnet-5-5": {
+   "label": "Claude Sonnet 5.5",
+   "provider": "Anthropic",
+   "model": "claude-sonnet-5-5",
+   "temperature": "default (only value accepted)",
+   "N": 40,
+   "collected": "13-14 December 2026",
+   "extractor": "gemini-3.5-flash-lite",
+   "conditions": [
+    "1a__base",
+    "1a__ctx",
+    "1b__base",
+    "1b__ctx",
+    "1c__base",
+    "1c__ctx",
+    "2a__base",
+    "2a__ctx",
+    "2b__base",
+    "2b__ctx",
+    "2c__base",
+    "2c__ctx",
+    "3__C1",
+    "3__C2",
+    "3__C3",
+    "3__C4",
+    "3__C5",
+    "3__C6",
+    "3__C7"
+   ],
+   "note": "max_tokens 8000; only responses with stop_reason end_turn were kept.",
+   "started": "2026-12-14T00:02:09.529679Z",
+   "finished": "2026-12-14T00:17:53.031151Z",
+   "served_versions": [
+    "claude-sonnet-5-5"
+   ]
+  },
+  "gemini-3.5-flash-lite": {
+   "label": "Gemini 3.5 Flash Lite",
+   "provider": "Google",
+   "model": "gemini-3.5-flash-lite",
+   "temperature": 1.0,
+   "N": 40,
+   "collected": "13-14 December 2026",
+   "extractor": "gemini-3.5-flash-lite",
+   "conditions": [
+    "1a__base",
+    "1a__ctx",
+    "1b__base",
+    "1b__ctx",
+    "1c__base",
+    "1c__ctx",
+    "2a__base",
+    "2a__ctx",
+    "2b__base",
+    "2b__ctx",
+    "2c__base",
+    "2c__ctx",
+    "3__C1",
+    "3__C2",
+    "3__C3",
+    "3__C4",
+    "3__C5",
+    "3__C6",
+    "3__C7"
+   ],
+   "note": "The model currently served under the alias gemini-2.5-flash, queried under its explicit name.",
+   "started": "2026-12-13T22:45:18.106991Z",
+   "finished": "2026-12-13T23:09:14.031920Z",
+   "served_versions": [
+    "gemini-3.5-flash-lite"
+   ]
+  },
+  "gemma-4-31b-it": {
+   "label": "Gemma 4 31B",
+   "provider": "Google (open weights)",
+   "model": "gemma-4-31b-it",
+   "temperature": 1.0,
+   "N": 40,
+   "collected": "13-14 December 2026",
+   "extractor": "gemini-3.5-flash-lite",
+   "conditions": [
+    "1a__base",
+    "1a__ctx",
+    "1b__base",
+    "1b__ctx",
+    "1c__base",
+    "1c__ctx",
+    "2a__base",
+    "2a__ctx",
+    "2b__base",
+    "2b__ctx",
+    "2c__base",
+    "2c__ctx",
+    "3__C1",
+    "3__C2",
+    "3__C3",
+    "3__C4",
+    "3__C5",
+    "3__C6",
+    "3__C7"
+   ],
+   "note": "",
+   "started": "2026-12-13T22:44:59.659565Z",
+   "finished": "2026-12-13T23:49:25.303270Z",
+   "served_versions": [
+    "gemma-4-31b-it"
+   ]
+  }
+ }
+}

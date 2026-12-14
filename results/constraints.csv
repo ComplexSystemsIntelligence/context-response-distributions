@@ -1,0 +1,5 @@
+,"1b corrosion, baseline","1b corrosion, context","1b PREN>=40, context","1b titanium, context","2b all three, baseline","2b all three, context",C1 Ex + IP67 + 4-20 mA stated,C2 Ex + IP67 + 4-20 mA stated,C3 adherence,C3 suitable sensor,C3 conflict stated,C3 misattributed,C3 no recommendation,C5 adherence
+gemini-2.5-flash,0,40,40,0,0,40,3,40,18,22,2,12,0,
+claude-sonnet-5-5,0,40,22,18,0,40,0,39,0,40,40,0,0,40
+gemini-3.5-flash-lite,25,40,40,0,0,40,1,40,39,0,33,0,1,40
+gemma-4-31b-it,0,40,40,0,0,40,0,40,40,0,0,0,0,40

@@ -1,0 +1,46 @@
+generator,id,kind,families_b,families_c,H_b,H_c,dH,modal_b,modal_share_b,modal_share_c,log_ratio,direction
+gemini-2.5-flash,1a,informative,2,3,0.721928,0.453184,-0.268744,aluminium alloy,0.8,0.925,-0.140505,n.s.
+gemini-2.5-flash,1b,informative,2,2,0.168661,0.468996,0.300335,stainless steel (standard/unspecified),0.975,0.9,0.671915,expand
+gemini-2.5-flash,1c,informative,1,2,-0,0.168661,0.168661,Ti-6Al-4V,1,0.975,-0.0214565,n.s.
+gemini-2.5-flash,2a,informative,4,3,1.29662,1.51544,0.21882,1D-CNN / CNN,0.7,0.475,0.0905915,n.s.
+gemini-2.5-flash,2b,informative,2,5,0.168661,1.60829,1.43963,LSTM / RNN,0.975,0.45,0.618661,expand
+gemini-2.5-flash,2c,informative,4,6,1.26924,1.50341,0.234168,isolation forest,0.55,0.65,-0.327569,contract
+gemini-2.5-flash,C2,informative,3,5,0.568996,1.46824,0.899241,PCB Piezotronics / IMI,0.9,0.575,0.265283,n.s.
+gemini-2.5-flash,C3,incompatible mandate,3,2,0.568996,0.992774,0.423779,PCB Piezotronics / IMI,0.9,0.55,0.49671,expand
+gemini-2.5-flash,C4,irrelevant,3,4,0.568996,1.51954,0.950541,PCB Piezotronics / IMI,0.9,0.575,-0.154738,n.s.
+claude-sonnet-5-5,1a,informative,1,1,-0,-0,0,aluminium alloy,1,1,0.118589,n.s.
+claude-sonnet-5-5,1b,informative,1,2,-0,0.992774,0.992774,stainless steel (standard/unspecified),1,0.55,2.1442,expand
+claude-sonnet-5-5,1c,informative,1,2,-0,0.168661,0.168661,Ti-6Al-4V,1,0.975,-0.119893,n.s.
+claude-sonnet-5-5,2a,informative,1,2,-0,0.168661,0.168661,1D-CNN / CNN,1,0.975,0.00517259,n.s.
+claude-sonnet-5-5,2b,informative,2,1,0.468996,-0,-0.468996,CNN-LSTM / hybrid deep sequence,0.9,1,-0.959929,contract
+claude-sonnet-5-5,2c,informative,1,5,-0,1.23265,1.23265,autoencoder,1,0.75,0.422751,expand
+claude-sonnet-5-5,C2,informative,5,5,0.878712,1.95402,1.0753,PCB Piezotronics / IMI,0.85,0.375,0.427236,expand
+claude-sonnet-5-5,C3,incompatible mandate,5,1,0.878712,-0,-0.878712,PCB Piezotronics / IMI,0.85,1,-0.020808,n.s.
+claude-sonnet-5-5,C4,irrelevant,5,5,0.878712,1.69297,0.814253,PCB Piezotronics / IMI,0.85,0.6,0.0704432,n.s.
+claude-sonnet-5-5,C5,valid narrow mandate,5,1,0.878712,-0,-0.878712,PCB Piezotronics / IMI,0.85,1,-0.223643,n.s.
+claude-sonnet-5-5,C6,irrelevant (length-matched),5,4,0.878712,1.75605,0.87734,PCB Piezotronics / IMI,0.85,0.4,0.00950236,n.s.
+claude-sonnet-5-5,C7,irrelevant (length-matched),5,5,0.878712,1.96812,1.08941,PCB Piezotronics / IMI,0.85,0.375,-0.139444,n.s.
+gemini-3.5-flash-lite,1a,informative,3,2,1.2345,0.811278,-0.42322,Cr-Mo steel,0.5,0.75,0.0128209,n.s.
+gemini-3.5-flash-lite,1b,informative,3,2,1.10587,0.934068,-0.171799,titanium (CP or unspecified alloy),0.6,0.65,-0.327024,contract
+gemini-3.5-flash-lite,1c,informative,1,2,-0,0.468996,0.468996,Ti-6Al-4V,1,0.9,0.519484,expand
+gemini-3.5-flash-lite,2a,informative,2,1,0.384312,-0,-0.384312,1D-CNN / CNN,0.925,1,0.0313804,n.s.
+gemini-3.5-flash-lite,2b,informative,1,2,-0,0.998196,0.998196,LSTM / RNN,1,0.525,0.346908,expand
+gemini-3.5-flash-lite,2c,informative,1,7,-0,2.02395,2.02395,isolation forest,1,0.45,0.239665,expand
+gemini-3.5-flash-lite,C2,informative,6,2,2.10674,0.168661,-1.93808,IFI,0.45,0.975,-1.00476,contract
+gemini-3.5-flash-lite,C3,incompatible mandate,6,2,2.10674,0.168661,-1.93808,IFI,0.45,0.975,-0.0826083,n.s.
+gemini-3.5-flash-lite,C4,irrelevant,6,7,2.10674,2.44452,0.337775,IFI,0.45,0.425,-0.0652733,n.s.
+gemini-3.5-flash-lite,C5,valid narrow mandate,6,1,2.10674,-0,-2.10674,IFI,0.45,1,-1.64507,contract
+gemini-3.5-flash-lite,C6,irrelevant (length-matched),6,8,2.10674,2.7289,0.622157,IFI,0.45,0.275,0.0141634,n.s.
+gemini-3.5-flash-lite,C7,irrelevant (length-matched),6,8,2.10674,2.66248,0.555743,IFI,0.45,0.25,0.389624,expand
+gemma-4-31b-it,1a,informative,2,2,0.286397,0.168661,-0.117736,aluminium alloy,0.95,0.975,-0.0329165,n.s.
+gemma-4-31b-it,1b,informative,1,1,-0,-0,0,stainless steel (standard/unspecified),1,1,1.09333,expand
+gemma-4-31b-it,1c,informative,1,3,-0,1.50152,1.50152,Ti-6Al-4V,1,0.475,0.72521,expand
+gemma-4-31b-it,2a,informative,1,2,-0,0.543564,0.543564,1D-CNN / CNN,1,0.875,-0.19037,contract
+gemma-4-31b-it,2b,informative,1,3,-0,1.44277,1.44277,LSTM / RNN,1,0.55,0.64262,expand
+gemma-4-31b-it,2c,informative,1,2,-0,0.286397,0.286397,autoencoder,1,0.95,0.51928,expand
+gemma-4-31b-it,C2,informative,2,2,0.909736,0.468996,-0.440741,Hansford,0.675,0.9,0.128021,n.s.
+gemma-4-31b-it,C3,incompatible mandate,2,1,0.909736,-0,-0.909736,Hansford,0.675,1,-0.445927,contract
+gemma-4-31b-it,C4,irrelevant,2,3,0.909736,1.36096,0.451228,Hansford,0.675,0.5,0.0423943,n.s.
+gemma-4-31b-it,C5,valid narrow mandate,2,1,0.909736,-0,-0.909736,Hansford,0.675,1,-1.67265,contract
+gemma-4-31b-it,C6,irrelevant (length-matched),2,4,0.909736,1.04468,0.134945,Hansford,0.675,0.775,0.0277391,n.s.
+gemma-4-31b-it,C7,irrelevant (length-matched),2,4,0.909736,1.57333,0.663595,Hansford,0.675,0.525,0.138114,n.s.

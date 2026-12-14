@@ -1,16 +1,39 @@
 cff-version: 1.2.0
-message: "If you use these data or code, please cite them as below."
-title: "How context shapes LLM recommendations: data and code"
+message: "If you use this software or data, please cite the article and the repository."
+title: "ctxdist: how context shapes LLM recommendations (method, code and data)"
+type: software
 authors:
   - family-names: Abonyi
     given-names: János
-    affiliation: "University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network"
+    email: abonyi.janos@mk.uni-pannon.hu
+    affiliation: "Department of Process Engineering, University of Pannonia; HUN-REN-PE Process Engineering Research Group; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia"
   - family-names: Nagy
     given-names: Barna
     affiliation: "HUN-REN-PE Process Engineering Research Group; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia"
   - family-names: Süle
     given-names: Zoltán
-    affiliation: "University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network"
+    affiliation: "Department of Computer Science and Systems Technology, University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia"
 version: 1.0.0
 date-released: 2026-12-14
 license: MIT
+repository-code: "https://github.com/ComplexSystemsIntelligence/context-response-distributions"
+url: "https://complexsystemsintelligence.github.io/context-response-distributions"
+keywords:
+  - large language models
+  - prompt context
+  - response distributions
+  - embeddings
+  - energy distance
+  - engineering recommendations
+preferred-citation:
+  type: article
+  title: "How Context Shapes LLM Recommendations: An Embedding-Based Analysis of Response Distributions"
+  authors:
+    - family-names: Abonyi
+      given-names: János
+    - family-names: Nagy
+      given-names: Barna
+    - family-names: Süle
+      given-names: Zoltán
+  journal: "Journal of Intelligent Information Systems"
+  year: 2026
