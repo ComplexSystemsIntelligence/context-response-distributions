@@ -1,0 +1,6 @@
+﻿ctxdist.entities.designation
+============================
+
+.. currentmodule:: ctxdist.entities
+
+.. autofunction:: designation

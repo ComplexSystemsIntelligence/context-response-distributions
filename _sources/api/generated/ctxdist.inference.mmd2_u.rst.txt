@@ -1,0 +1,6 @@
+﻿ctxdist.inference.mmd2\_u
+=========================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: mmd2_u

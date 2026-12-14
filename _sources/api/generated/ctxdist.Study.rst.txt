@@ -1,0 +1,33 @@
+﻿ctxdist.Study
+=============
+
+.. currentmodule:: ctxdist
+
+.. autoclass:: Study
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~Study.__init__
+      ~Study.clouds
+      ~Study.comparison
+      ~Study.comparisons
+      ~Study.embeddings
+      ~Study.generator
+      ~Study.label
+      ~Study.prompt
+      ~Study.prompt_embedding
+      ~Study.question_embedding
+      ~Study.records
+      ~Study.responses
+   
+   
+
+   
+   
+   

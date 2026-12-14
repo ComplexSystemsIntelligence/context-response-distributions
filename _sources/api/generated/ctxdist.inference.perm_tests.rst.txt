@@ -1,0 +1,6 @@
+﻿ctxdist.inference.perm\_tests
+=============================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: perm_tests

@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.floors
+=======================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: floors

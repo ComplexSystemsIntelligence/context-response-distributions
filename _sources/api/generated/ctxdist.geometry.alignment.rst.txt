@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.alignment
+==========================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: alignment

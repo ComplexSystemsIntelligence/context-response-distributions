@@ -1,0 +1,6 @@
+﻿ctxdist.inference.resample\_ci
+==============================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: resample_ci

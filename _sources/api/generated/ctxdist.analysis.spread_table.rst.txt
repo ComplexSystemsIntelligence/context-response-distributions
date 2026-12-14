@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.spread\_table
+==============================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: spread_table

@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.mean\_pairwise
+===============================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: mean_pairwise

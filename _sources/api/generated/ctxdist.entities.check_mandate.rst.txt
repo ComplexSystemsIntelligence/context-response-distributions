@@ -1,0 +1,6 @@
+﻿ctxdist.entities.check\_mandate
+===============================
+
+.. currentmodule:: ctxdist.entities
+
+.. autofunction:: check_mandate

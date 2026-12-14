@@ -1,0 +1,6 @@
+﻿ctxdist.plots.energy\_by\_kind
+==============================
+
+.. currentmodule:: ctxdist.plots
+
+.. autofunction:: energy_by_kind

@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.diversity\_vs\_geometry
+========================================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: diversity_vs_geometry

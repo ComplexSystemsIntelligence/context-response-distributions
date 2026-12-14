@@ -1,0 +1,6 @@
+﻿ctxdist.plots.mds2
+==================
+
+.. currentmodule:: ctxdist.plots
+
+.. autofunction:: mds2

@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.L\_logradius
+=============================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: L_logradius

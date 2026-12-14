@@ -1,0 +1,6 @@
+﻿ctxdist.collect.embed
+=====================
+
+.. currentmodule:: ctxdist.collect
+
+.. autofunction:: embed

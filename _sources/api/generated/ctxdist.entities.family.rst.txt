@@ -1,0 +1,6 @@
+﻿ctxdist.entities.family
+=======================
+
+.. currentmodule:: ctxdist.entities
+
+.. autofunction:: family

@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.tests
+======================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: tests

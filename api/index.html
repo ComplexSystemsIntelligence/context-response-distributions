@@ -1,0 +1,893 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <title>API reference &#8212; ctxdist</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../_static/custom.css?v=6334a82f" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../_static/documentation_options.js?v=8d563738"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'api/index';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../_static/new-tab.js?v=4c3773f5"></script>
+    <link rel="icon" href="../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../genindex.html" />
+    <link rel="search" title="Search" href="../search.html" />
+    <link rel="next" title="ctxdist.Study" href="generated/ctxdist.Study.html" />
+    <link rel="prev" title="Reproducing the results" href="../reproduce.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0" />
+  
+    
+    <script src="../_static/searchtools.js"></script>
+    <script src="../_static/language_data.js"></script>
+    <script src="../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">ctxdist</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../concepts.html">
+    Method
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../design.html">
+    Study design
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../reproduce.html">
+    Reproducing the results
+  </a>
+</li>
+
+
+<li class=" current active">
+  <a class="nav-link dropdown-item nav-internal" href="#" aria-current="page">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/context-response-distributions" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+    <button type="button" class="pst-navbar-icon sidebar-toggle secondary-toggle" aria-label="On this page" aria-expanded="false" aria-controls="pst-secondary-sidebar-modal">
+      <span class="fa-solid fa-outdent"></span>
+    </button>
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../concepts.html">
+    Method
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../design.html">
+    Study design
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../reproduce.html">
+    Reproducing the results
+  </a>
+</li>
+
+
+<li class="nav-item current active">
+  <a class="nav-link nav-internal" href="#" aria-current="page">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/context-response-distributions" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+    <div class="sidebar-primary-items__start sidebar-primary__section">
+        <div class="sidebar-primary-item pst-sidebar-collapse"><button type="button" id="pst-collapse-sidebar-button" aria-expanded="true" aria-controls="pst-primary-sidebar">
+  <svg class="pst-icon" role="img" aria-hidden="true" focusable="false" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg">
+    <path fill="currentColor" d="M3 15.5C2.36232 15.5 1.74874 15.2564 1.28478 14.8189C0.820828 14.3815 0.541576 13.7832 0.504167 13.1467L0.5 13L0.5 3C0.499965 2.36232 0.743605 1.74874 1.18107 1.28478C1.61854 0.820828 2.21676 0.541576 2.85333 0.504167L3 0.5L13 0.5C13.6377 0.499965 14.2513 0.743605 14.7152 1.18107C15.1792 1.61854 15.4584 2.21676 15.4958 2.85333L15.5 3L15.5 13C15.5 13.6377 15.2564 14.2513 14.8189 14.7152C14.3815 15.1792 13.7832 15.4584 13.1467 15.4958L13 15.5L3 15.5ZM3 13.8333L10.5 13.8333L10.5 2.16667L3 2.16667C2.79589 2.16669 2.59889 2.24163 2.44636 2.37726C2.29383 2.5129 2.19638 2.69979 2.1725 2.9025L2.16667 3L2.16667 13C2.16669 13.2041 2.24163 13.4011 2.37726 13.5536C2.5129 13.7062 2.69979 13.8036 2.9025 13.8275L3 13.8333ZM6.65583 10.325L6.5775 10.2558L4.91083 8.58917C4.76735 8.44567 4.68116 8.25476 4.66843 8.05223C4.65569 7.84971 4.71729 7.6495 4.84167 7.48917L4.91083 7.41083L6.5775 5.74417C6.72747 5.59471 6.9287 5.50794 7.14032 5.50148C7.35194 5.49502 7.55809 5.56935 7.7169 5.70937C7.8757 5.8494 7.97525 6.04463 7.99533 6.25539C8.01541 6.46616 7.95451 6.67667 7.825 6.84417L7.75583 6.9225L6.67917 8L7.75583 9.0775C7.89931 9.22099 7.98551 9.41191 7.99824 9.61443C8.01097 9.81695 7.94938 10.0172 7.825 10.1775L7.75583 10.2558C7.61234 10.3993 7.42142 10.4855 7.2189 10.4982C7.01638 10.511 6.81617 10.4494 6.65583 10.325Z"/>
+  </svg>
+  <span class="pst-collapse-sidebar-label">Collapse Sidebar</span>
+  <span class="pst-expand-sidebar-label">Expand Sidebar</span>
+</button></div>
+        <div class="sidebar-primary-item">
+
+<nav class="bd-docs-nav bd-links"
+     aria-label="Section Navigation">
+  <p class="bd-links__title" role="heading" aria-level="1">Section Navigation</p>
+  <div class="bd-toc-item navbar-nav"><ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.Study.html">ctxdist.Study</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.Comparison.html">ctxdist.Comparison</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.results.html">ctxdist.results</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.fetch_data.html">ctxdist.fetch_data</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.find_data.html">ctxdist.find_data</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.pair_stats.html">ctxdist.geometry.pair_stats</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.mean_pairwise.html">ctxdist.geometry.mean_pairwise</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.L_logradius.html">ctxdist.geometry.L_logradius</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.HE_pair.html">ctxdist.geometry.HE_pair</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.n_clusters.html">ctxdist.geometry.n_clusters</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.alignment.html">ctxdist.geometry.alignment</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.centroid_dist.html">ctxdist.geometry.centroid_dist</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.cosdist.html">ctxdist.geometry.cosdist</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.geometry.unit.html">ctxdist.geometry.unit</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.perm_tests.html">ctxdist.inference.perm_tests</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.split_half_floor.html">ctxdist.inference.split_half_floor</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.spread_ratio_ci.html">ctxdist.inference.spread_ratio_ci</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.resample_ci.html">ctxdist.inference.resample_ci</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.energy_stat.html">ctxdist.inference.energy_stat</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.mmd2_u.html">ctxdist.inference.mmd2_u</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.inference.holm.html">ctxdist.inference.holm</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.family.html">ctxdist.entities.family</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.designation.html">ctxdist.entities.designation</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.diversity.html">ctxdist.entities.diversity</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.check_1b.html">ctxdist.entities.check_1b</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.check_2b.html">ctxdist.entities.check_2b</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.check_c2.html">ctxdist.entities.check_c2</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.entities.check_mandate.html">ctxdist.entities.check_mandate</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.descriptors.html">ctxdist.analysis.descriptors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.tests.html">ctxdist.analysis.tests</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.floors.html">ctxdist.analysis.floors</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.spread_table.html">ctxdist.analysis.spread_table</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.constraints.html">ctxdist.analysis.constraints</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.diversity_vs_geometry.html">ctxdist.analysis.diversity_vs_geometry</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.consistency.html">ctxdist.analysis.consistency</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.analysis.lengths.html">ctxdist.analysis.lengths</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.style.html">ctxdist.plots.style</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.spread_forest.html">ctxdist.plots.spread_forest</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.constraint_dumbbell.html">ctxdist.plots.constraint_dumbbell</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.cloud_map.html">ctxdist.plots.cloud_map</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.energy_by_kind.html">ctxdist.plots.energy_by_kind</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.plots.mds2.html">ctxdist.plots.mds2</a></li>
+</ul>
+<ul class="nav bd-sidenav">
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.collect.generate.html">ctxdist.collect.generate</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.collect.extract.html">ctxdist.collect.extract</a></li>
+<li class="toctree-l1"><a class="reference internal" href="generated/ctxdist.collect.embed.html">ctxdist.collect.embed</a></li>
+</ul>
+</div>
+</nav></div>
+    </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">API reference</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <section id="api-reference">
+<h1>API reference<a class="headerlink" href="#api-reference" title="Link to this heading">#</a></h1>
+<section id="data-access">
+<h2>Data access<a class="headerlink" href="#data-access" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.Study.html#ctxdist.Study" title="ctxdist.Study"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Study</span></code></a>([root])</p></td>
+<td><p>The experiment: 7 tasks, 19 prompts, 4 generators, 40 responses per prompt and generator.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.Comparison.html#ctxdist.Comparison" title="ctxdist.Comparison"><code class="xref py py-obj docutils literal notranslate"><span class="pre">Comparison</span></code></a>(id, task, baseline, context, kind)</p></td>
+<td><p>One baseline-versus-context comparison of the design.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.results.html#ctxdist.results" title="ctxdist.results"><code class="xref py py-obj docutils literal notranslate"><span class="pre">results</span></code></a>(name)</p></td>
+<td><p>A result table of the study (<code class="docutils literal notranslate"><span class="pre">results/&lt;name&gt;.csv</span></code>) as a DataFrame.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.fetch_data.html#ctxdist.fetch_data" title="ctxdist.fetch_data"><code class="xref py py-obj docutils literal notranslate"><span class="pre">fetch_data</span></code></a>([dest, ref])</p></td>
+<td><p>Download the <code class="docutils literal notranslate"><span class="pre">data</span></code> folder of the repository (about 100 MB) and return its path.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.find_data.html#ctxdist.find_data" title="ctxdist.find_data"><code class="xref py py-obj docutils literal notranslate"><span class="pre">find_data</span></code></a>([root])</p></td>
+<td><p>Directory that holds <code class="docutils literal notranslate"><span class="pre">study.json</span></code>; searched in <code class="docutils literal notranslate"><span class="pre">root</span></code>, <code class="docutils literal notranslate"><span class="pre">$CTXDIST_DATA</span></code>, ./data and the repository.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="geometry-of-response-clouds">
+<h2>Geometry of response clouds<a class="headerlink" href="#geometry-of-response-clouds" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.geometry.pair_stats.html#ctxdist.geometry.pair_stats" title="ctxdist.geometry.pair_stats"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.pair_stats</span></code></a>(q, Vb, Vc[, k, delta, qc])</p></td>
+<td><p>All descriptors of a baseline cloud <code class="docutils literal notranslate"><span class="pre">Vb</span></code> and a contextual cloud <code class="docutils literal notranslate"><span class="pre">Vc</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.geometry.mean_pairwise.html#ctxdist.geometry.mean_pairwise" title="ctxdist.geometry.mean_pairwise"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.mean_pairwise</span></code></a>(D)</p></td>
+<td><p>Spread S: mean pairwise cosine dissimilarity of a cloud.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.geometry.L_logradius.html#ctxdist.geometry.L_logradius" title="ctxdist.geometry.L_logradius"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.L_logradius</span></code></a>(D[, k, delta])</p></td>
+<td><p>Local dispersion L: mean log distance to the k-th nearest neighbour.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.geometry.HE_pair.html#ctxdist.geometry.HE_pair" title="ctxdist.geometry.HE_pair"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.HE_pair</span></code></a>(Db, Dc[, bins])</p></td>
+<td><p>Entropy H_E (bits) of the MST edge lengths of two clouds on common histogram bins.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.geometry.n_clusters.html#ctxdist.geometry.n_clusters" title="ctxdist.geometry.n_clusters"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.n_clusters</span></code></a>(D[, k])</p></td>
+<td><p>Number of DBSCAN clusters, with eps set to the mean k-th neighbour distance.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.geometry.alignment.html#ctxdist.geometry.alignment" title="ctxdist.geometry.alignment"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.alignment</span></code></a>(q, V)</p></td>
+<td><p>Question similarity A: mean cosine similarity of the responses to the question <code class="docutils literal notranslate"><span class="pre">q</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.geometry.centroid_dist.html#ctxdist.geometry.centroid_dist" title="ctxdist.geometry.centroid_dist"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.centroid_dist</span></code></a>(V)</p></td>
+<td><p>Mean cosine dissimilarity of the responses to their normalised centroid.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.geometry.cosdist.html#ctxdist.geometry.cosdist" title="ctxdist.geometry.cosdist"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.cosdist</span></code></a>(V)</p></td>
+<td><p>Matrix of cosine dissimilarities between the (unit) rows of <code class="docutils literal notranslate"><span class="pre">V</span></code>.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.geometry.unit.html#ctxdist.geometry.unit" title="ctxdist.geometry.unit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">geometry.unit</span></code></a>(V)</p></td>
+<td><p>Rows of <code class="docutils literal notranslate"><span class="pre">V</span></code> scaled to unit length, as float64.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="inference">
+<h2>Inference<a class="headerlink" href="#inference" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.inference.perm_tests.html#ctxdist.inference.perm_tests" title="ctxdist.inference.perm_tests"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.perm_tests</span></code></a>(Vb, Vc[, n_perm, seed, k])</p></td>
+<td><p>Label-permutation tests of a baseline and a contextual cloud.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.inference.split_half_floor.html#ctxdist.inference.split_half_floor" title="ctxdist.inference.split_half_floor"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.split_half_floor</span></code></a>(Vb, Vc[, R, seed, k])</p></td>
+<td><p>Split-half noise floor of the spread and log-radius differences.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.inference.spread_ratio_ci.html#ctxdist.inference.spread_ratio_ci" title="ctxdist.inference.spread_ratio_ci"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.spread_ratio_ci</span></code></a>(Vb, Vc[, B, seed, ...])</p></td>
+<td><p>Percentile bootstrap interval of the spread ratio S_C / S_0 (clouds resampled independently).</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.inference.resample_ci.html#ctxdist.inference.resample_ci" title="ctxdist.inference.resample_ci"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.resample_ci</span></code></a>(q, Vb, Vc[, B, seed, ...])</p></td>
+<td><p>Percentile intervals of the descriptor changes under within-condition resampling.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.inference.energy_stat.html#ctxdist.inference.energy_stat" title="ctxdist.inference.energy_stat"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.energy_stat</span></code></a>(Dx, n)</p></td>
+<td><p>Energy distance from a pooled Euclidean distance matrix; the first <code class="docutils literal notranslate"><span class="pre">n</span></code> rows are sample X.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.inference.mmd2_u.html#ctxdist.inference.mmd2_u" title="ctxdist.inference.mmd2_u"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.mmd2_u</span></code></a>(Kp, n)</p></td>
+<td><p>Unbiased squared maximum mean discrepancy from a pooled kernel matrix.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.inference.holm.html#ctxdist.inference.holm" title="ctxdist.inference.holm"><code class="xref py py-obj docutils literal notranslate"><span class="pre">inference.holm</span></code></a>(pvals)</p></td>
+<td><p>Holm step-down adjustment of a family of p-values.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="entity-families-and-constraint-checks">
+<h2>Entity families and constraint checks<a class="headerlink" href="#entity-families-and-constraint-checks" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.entities.family.html#ctxdist.entities.family" title="ctxdist.entities.family"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.family</span></code></a>(rec, schema[, use_second])</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.entities.designation.html#ctxdist.entities.designation" title="ctxdist.entities.designation"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.designation</span></code></a>(rec, schema)</p></td>
+<td><p>Designation-level label: normalised first two fields (entity + grade/variant).</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.entities.diversity.html#ctxdist.entities.diversity" title="ctxdist.entities.diversity"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.diversity</span></code></a>(labels)</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.entities.check_1b.html#ctxdist.entities.check_1b" title="ctxdist.entities.check_1b"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.check_1b</span></code></a>(rec)</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.entities.check_2b.html#ctxdist.entities.check_2b" title="ctxdist.entities.check_2b"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.check_2b</span></code></a>(rec, raw_text)</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.entities.check_c2.html#ctxdist.entities.check_c2" title="ctxdist.entities.check_c2"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.check_c2</span></code></a>(raw_text)</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.entities.check_mandate.html#ctxdist.entities.check_mandate" title="ctxdist.entities.check_mandate"><code class="xref py py-obj docutils literal notranslate"><span class="pre">entities.check_mandate</span></code></a>(rec, raw_text, target)</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="analyses-of-the-study">
+<h2>Analyses of the study<a class="headerlink" href="#analyses-of-the-study" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.analysis.descriptors.html#ctxdist.analysis.descriptors" title="ctxdist.analysis.descriptors"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.descriptors</span></code></a>(study, g[, ...])</p></td>
+<td><p>Geometric descriptors (<code class="docutils literal notranslate"><span class="pre">pair_stats</span></code>) of every comparison of a generator.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.analysis.tests.html#ctxdist.analysis.tests" title="ctxdist.analysis.tests"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.tests</span></code></a>(study, g[, comparisons, ...])</p></td>
+<td><p>Permutation tests of every comparison of a generator, with Holm-adjusted p-values (the family is the set of comparisons of the generator).</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.analysis.floors.html#ctxdist.analysis.floors" title="ctxdist.analysis.floors"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.floors</span></code></a>(study, g[, comparisons, R])</p></td>
+<td><p>Split-half noise floors of every comparison of a generator.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.analysis.spread_table.html#ctxdist.analysis.spread_table" title="ctxdist.analysis.spread_table"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.spread_table</span></code></a>(study[, generators, ...])</p></td>
+<td><p>Spread ratio with bootstrap interval, its test and the energy distance for every generator and comparison (long format).</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.analysis.constraints.html#ctxdist.analysis.constraints" title="ctxdist.analysis.constraints"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.constraints</span></code></a>(study[, generators])</p></td>
+<td><p>Counts (of 40) of records that satisfy the constraints stated in the context.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.analysis.diversity_vs_geometry.html#ctxdist.analysis.diversity_vs_geometry" title="ctxdist.analysis.diversity_vs_geometry"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.diversity_vs_geometry</span></code></a>(study, spread)</p></td>
+<td><p>Change in family entropy and modal share next to the log spread ratio.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.analysis.consistency.html#ctxdist.analysis.consistency" title="ctxdist.analysis.consistency"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.consistency</span></code></a>(study, spread)</p></td>
+<td><p>Consistency-based criteria for the sensor prompts: family agreement (self-consistency), embedding consistency (1 - spread) and the composite J0.5.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.analysis.lengths.html#ctxdist.analysis.lengths" title="ctxdist.analysis.lengths"><code class="xref py py-obj docutils literal notranslate"><span class="pre">analysis.lengths</span></code></a>(study)</p></td>
+<td><p>Prompt length and mean response length (words).</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="figures">
+<h2>Figures<a class="headerlink" href="#figures" title="Link to this heading">#</a></h2>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.plots.style.html#ctxdist.plots.style" title="ctxdist.plots.style"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.style</span></code></a>()</p></td>
+<td><p>A light, readable matplotlib style for the figures of the documentation.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.plots.spread_forest.html#ctxdist.plots.spread_forest" title="ctxdist.plots.spread_forest"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.spread_forest</span></code></a>(spread[, ax, order, ...])</p></td>
+<td><p>Spread ratio S_C/S_0 with 95% bootstrap interval for every generator and comparison.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.plots.constraint_dumbbell.html#ctxdist.plots.constraint_dumbbell" title="ctxdist.plots.constraint_dumbbell"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.constraint_dumbbell</span></code></a>(cons[, ax, n])</p></td>
+<td><p>Share of records meeting the stated constraints, baseline (open) to context (filled).</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.plots.cloud_map.html#ctxdist.plots.cloud_map" title="ctxdist.plots.cloud_map"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.cloud_map</span></code></a>(study, g, cid[, ax, ...])</p></td>
+<td><p>Baseline and contextual clouds of one comparison in a common two-dimensional map.</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.plots.energy_by_kind.html#ctxdist.plots.energy_by_kind" title="ctxdist.plots.energy_by_kind"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.energy_by_kind</span></code></a>(spread[, ax])</p></td>
+<td><p>Energy distance of every comparison, grouped by the kind of context.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.plots.mds2.html#ctxdist.plots.mds2" title="ctxdist.plots.mds2"><code class="xref py py-obj docutils literal notranslate"><span class="pre">plots.mds2</span></code></a>(D)</p></td>
+<td><p>Classical multidimensional scaling of a dissimilarity matrix to two dimensions.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="module-ctxdist.collect">
+<span id="data-collection"></span><h2>Data collection<a class="headerlink" href="#module-ctxdist.collect" title="Link to this heading">#</a></h2>
+<p>Data collection: generation, extraction and embedding (requires API keys).</p>
+<p>Usage (from the repository root):</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">ctxdist</span><span class="o">.</span><span class="n">collect</span> <span class="n">generate</span> <span class="n">claude</span><span class="o">-</span><span class="n">sonnet</span><span class="o">-</span><span class="mi">5</span><span class="o">-</span><span class="mi">5</span>
+<span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">ctxdist</span><span class="o">.</span><span class="n">collect</span> <span class="n">extract</span> <span class="n">claude</span><span class="o">-</span><span class="n">sonnet</span><span class="o">-</span><span class="mi">5</span><span class="o">-</span><span class="mi">5</span>
+<span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">ctxdist</span><span class="o">.</span><span class="n">collect</span> <span class="n">extract</span><span class="o">-</span><span class="n">alt</span> <span class="n">gemini</span><span class="o">-</span><span class="mf">2.5</span><span class="o">-</span><span class="n">flash</span>
+<span class="n">python</span> <span class="o">-</span><span class="n">m</span> <span class="n">ctxdist</span><span class="o">.</span><span class="n">collect</span> <span class="n">embed</span> <span class="n">claude</span><span class="o">-</span><span class="n">sonnet</span><span class="o">-</span><span class="mi">5</span><span class="o">-</span><span class="mi">5</span>
+</pre></div>
+</div>
+<p>Every stage is resumable: finished items in <code class="docutils literal notranslate"><span class="pre">data/</span></code> are kept and only missing ones are
+requested. <code class="docutils literal notranslate"><span class="pre">GEMINI_API_KEY</span></code> serves the Gemini and Gemma models and the embeddings;
+<code class="docutils literal notranslate"><span class="pre">ANTHROPIC_API_KEY</span></code> serves Claude. The responses of gemini-2.5-flash were collected with
+the notebook in <code class="docutils literal notranslate"><span class="pre">collection/</span></code>, with the same instruction, schemas and settings.</p>
+<div class="pst-scrollable-table-container"><table class="autosummary longtable table">
+<tbody>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.collect.generate.html#ctxdist.collect.generate" title="ctxdist.collect.generate"><code class="xref py py-obj docutils literal notranslate"><span class="pre">generate</span></code></a>(g[, root, workers])</p></td>
+<td><p>Collect N responses per condition for generator <code class="docutils literal notranslate"><span class="pre">g</span></code> into <code class="docutils literal notranslate"><span class="pre">data/responses/&lt;g&gt;.json</span></code>.</p></td>
+</tr>
+<tr class="row-even"><td><p><a class="reference internal" href="generated/ctxdist.collect.extract.html#ctxdist.collect.extract" title="ctxdist.collect.extract"><code class="xref py py-obj docutils literal notranslate"><span class="pre">extract</span></code></a>(g[, root, alternative])</p></td>
+<td><p>Reduce every response to a structured record (primary extractor of the generator, or the alternative extractor claude-sonnet-5-5).</p></td>
+</tr>
+<tr class="row-odd"><td><p><a class="reference internal" href="generated/ctxdist.collect.embed.html#ctxdist.collect.embed" title="ctxdist.collect.embed"><code class="xref py py-obj docutils literal notranslate"><span class="pre">embed</span></code></a>(g[, root])</p></td>
+<td><p>Embed the records and entity texts of generator <code class="docutils literal notranslate"><span class="pre">g</span></code>.</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+    <a class="left-prev"
+       href="../reproduce.html"
+       title="previous page">
+      <i class="fa-solid fa-angle-left"></i>
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">previous</p>
+        <p class="prev-next-title">Reproducing the results</p>
+      </div>
+    </a>
+    <a class="right-next"
+       href="generated/ctxdist.Study.html"
+       title="next page">
+      <div class="prev-next-info">
+        <p class="prev-next-subtitle">next</p>
+        <p class="prev-next-title">ctxdist.Study</p>
+      </div>
+      <i class="fa-solid fa-angle-right"></i>
+    </a>
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+                <dialog id="pst-secondary-sidebar-modal" tabindex="-1"></dialog>
+                <div id="pst-secondary-sidebar" class="bd-sidebar-secondary bd-toc"><div class="sidebar-secondary-items sidebar-secondary__inner">
+
+
+  <div class="sidebar-secondary-item">
+<div
+    id="pst-page-navigation-heading-2"
+    class="page-toc tocsection onthispage">
+    <i class="fa-solid fa-list"></i> On this page
+  </div>
+  <nav id="pst-page-toc-nav" class="page-toc" aria-labelledby="pst-page-navigation-heading-2">
+    <ul class="pst-show_toc_level nav section-nav flex-column">
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#data-access">Data access</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#geometry-of-response-clouds">Geometry of response clouds</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#inference">Inference</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#entity-families-and-constraint-checks">Entity families and constraint checks</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#analyses-of-the-study">Analyses of the study</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#figures">Figures</a></li>
+<li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#module-ctxdist.collect">Data collection</a></li>
+</ul>
+  </nav></div>
+
+  <div class="sidebar-secondary-item">
+
+  <div class="tocsection sourcelink">
+    <a href="../_sources/api/index.rst.txt">
+      <i class="fa-solid fa-file-lines"></i> Show Source
+    </a>
+  </div>
+</div>
+
+</div></div>
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, János Abonyi, Barna Nagy, Zoltán Süle.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

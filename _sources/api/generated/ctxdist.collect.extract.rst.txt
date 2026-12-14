@@ -1,0 +1,6 @@
+﻿ctxdist.collect.extract
+=======================
+
+.. currentmodule:: ctxdist.collect
+
+.. autofunction:: extract

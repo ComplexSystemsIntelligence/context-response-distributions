@@ -1,0 +1,32 @@
+﻿ctxdist.Comparison
+==================
+
+.. currentmodule:: ctxdist
+
+.. autoclass:: Comparison
+
+   
+   .. automethod:: __init__
+
+   
+   .. rubric:: Methods
+
+   .. autosummary::
+   
+      ~Comparison.__init__
+   
+   
+
+   
+   
+   .. rubric:: Attributes
+
+   .. autosummary::
+   
+      ~Comparison.id
+      ~Comparison.task
+      ~Comparison.baseline
+      ~Comparison.context
+      ~Comparison.kind
+   
+   

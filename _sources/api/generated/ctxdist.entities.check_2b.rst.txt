@@ -1,0 +1,6 @@
+﻿ctxdist.entities.check\_2b
+==========================
+
+.. currentmodule:: ctxdist.entities
+
+.. autofunction:: check_2b

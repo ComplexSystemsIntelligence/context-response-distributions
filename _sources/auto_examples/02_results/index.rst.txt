@@ -1,0 +1,102 @@
+
+
+.. _sphx_glr_auto_examples_02_results:
+
+Results
+-------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Spread ratio S_C/S_0 with its 95% bootstrap interval for every generator and comparison. Filled markers: the Holm-adjusted permutation test of the spread change is significant; open markers: it is not. The table is results/spread_all_generators.csv (recompute it with ctxdist.analysis.spread_table).">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_05_spread_across_generators_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_05_spread_across_generators`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Context moves spread in both directions</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Whatever the direction of the spread change, the answers met the stated requirements more often with context. The checks are explicit rules (ctxdist.entities): PREN of at least 40 or titanium for 1b, prediction intervals with an allowed model class and an explanation for 2b, and an Ex rating, IP67 and a 4-20 mA output stated for C2.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_06_constraints_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_06_constraints`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Constraint satisfaction rises</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The irrelevant notes C4, C6 and C7 (two of them as long as the informative context C2) moved the distribution far less than informative context, and rarely changed the spread.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_07_irrelevant_context_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_07_irrelevant_context`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Irrelevant context changes little</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The spread ratio follows the entity-level diversity of the answers: when context increases the number and evenness of recommended families, the cloud expands. The direction also follows how concentrated the baseline was: expansions start from baselines dominated by one family.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_08_entities_and_spread_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_08_entities_and_spread`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">What the direction depends on</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/02_results/plot_05_spread_across_generators
+   /auto_examples/02_results/plot_06_constraints
+   /auto_examples/02_results/plot_07_irrelevant_context
+   /auto_examples/02_results/plot_08_entities_and_spread
+

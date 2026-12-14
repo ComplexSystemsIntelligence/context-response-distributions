@@ -1,0 +1,64 @@
+
+:orphan:
+
+.. _sphx_glr_sg_execution_times:
+
+
+Computation times
+=================
+**00:04.629** total execution time for 10 files **from all galleries**:
+
+.. container::
+
+  .. raw:: html
+
+    <style scoped>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.3.0/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.datatables.net/1.13.6/css/dataTables.bootstrap5.min.css" rel="stylesheet" />
+    </style>
+    <script src="https://code.jquery.com/jquery-3.7.0.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/jquery.dataTables.min.js"></script>
+    <script src="https://cdn.datatables.net/1.13.6/js/dataTables.bootstrap5.min.js"></script>
+    <script type="text/javascript" class="init">
+    $(document).ready( function () {
+        $('table.sg-datatable').DataTable({order: [[1, 'desc']]});
+    } );
+    </script>
+
+  .. list-table::
+   :header-rows: 1
+   :class: table table-striped sg-datatable
+
+   * - Example
+     - Time
+     - Mem (MB)
+   * - :ref:`sphx_glr_auto_examples_01_method_plot_04_tests_and_floors.py` (``../examples/01_method/plot_04_tests_and_floors.py``)
+     - 00:01.645
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_01_method_plot_02_response_clouds.py` (``../examples/01_method/plot_02_response_clouds.py``)
+     - 00:00.746
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_01_method_plot_03_descriptors.py` (``../examples/01_method/plot_03_descriptors.py``)
+     - 00:00.563
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_02_results_plot_05_spread_across_generators.py` (``../examples/02_results/plot_05_spread_across_generators.py``)
+     - 00:00.428
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_02_results_plot_06_constraints.py` (``../examples/02_results/plot_06_constraints.py``)
+     - 00:00.338
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_02_results_plot_08_entities_and_spread.py` (``../examples/02_results/plot_08_entities_and_spread.py``)
+     - 00:00.277
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_03_robustness_plot_10_consistency_criteria.py` (``../examples/03_robustness/plot_10_consistency_criteria.py``)
+     - 00:00.223
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_03_robustness_plot_09_representation.py` (``../examples/03_robustness/plot_09_representation.py``)
+     - 00:00.208
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_02_results_plot_07_irrelevant_context.py` (``../examples/02_results/plot_07_irrelevant_context.py``)
+     - 00:00.186
+     - 0.0
+   * - :ref:`sphx_glr_auto_examples_01_method_plot_01_study.py` (``../examples/01_method/plot_01_study.py``)
+     - 00:00.014
+     - 0.0

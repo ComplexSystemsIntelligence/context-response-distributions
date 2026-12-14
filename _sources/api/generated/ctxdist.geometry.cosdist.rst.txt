@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.cosdist
+========================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: cosdist

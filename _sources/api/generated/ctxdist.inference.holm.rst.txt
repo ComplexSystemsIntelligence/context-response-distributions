@@ -1,0 +1,6 @@
+﻿ctxdist.inference.holm
+======================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: holm

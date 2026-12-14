@@ -1,0 +1,6 @@
+﻿ctxdist.inference.energy\_stat
+==============================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: energy_stat

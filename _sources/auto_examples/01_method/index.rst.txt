@@ -1,0 +1,102 @@
+
+
+.. _sphx_glr_auto_examples_01_method:
+
+The method step by step
+-----------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The study asks seven selection questions, each with and without context, to four generators. ctxdist.Study gives access to every prompt, raw answer, structured record and embedding by generator and condition.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_01_study_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_01_study`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Prompts, answers and records</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Each answer is a point in a 3072-dimensional embedding space. A two-dimensional map by classical multidimensional scaling of the cosine dissimilarities shows how a context moves the cloud. The labels name the most frequent entity families of each cloud (with counts).">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_02_response_clouds_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_02_response_clouds`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Response clouds: expansion and contraction</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="ctxdist.pair_stats computes every descriptor of a baseline and a contextual cloud: question similarity A, spread S, local log-radius L, MST edge entropy H_E, DBSCAN cluster count K and the relative changes.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_03_descriptors_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_03_descriptors`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Descriptors of a pair of clouds</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Forty answers per prompt give a noisy picture of a distribution. Label-permutation tests ask whether two clouds differ more than random relabelling would produce; the split-half floor shows how much the spread changes between two halves of the same baseline.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_04_tests_and_floors_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_04_tests_and_floors`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Two-sample tests and noise floors</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/01_method/plot_01_study
+   /auto_examples/01_method/plot_02_response_clouds
+   /auto_examples/01_method/plot_03_descriptors
+   /auto_examples/01_method/plot_04_tests_and_floors
+

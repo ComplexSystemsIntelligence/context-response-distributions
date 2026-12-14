@@ -1,0 +1,6 @@
+﻿ctxdist.fetch\_data
+===================
+
+.. currentmodule:: ctxdist
+
+.. autofunction:: fetch_data

@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.centroid\_dist
+===============================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: centroid_dist

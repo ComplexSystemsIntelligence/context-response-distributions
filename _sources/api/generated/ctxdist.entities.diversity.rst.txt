@@ -1,0 +1,6 @@
+﻿ctxdist.entities.diversity
+==========================
+
+.. currentmodule:: ctxdist.entities
+
+.. autofunction:: diversity

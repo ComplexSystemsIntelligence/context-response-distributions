@@ -1,0 +1,6 @@
+﻿ctxdist.plots.constraint\_dumbbell
+==================================
+
+.. currentmodule:: ctxdist.plots
+
+.. autofunction:: constraint_dumbbell

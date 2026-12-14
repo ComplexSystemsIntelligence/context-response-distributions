@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.pair\_stats
+============================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: pair_stats

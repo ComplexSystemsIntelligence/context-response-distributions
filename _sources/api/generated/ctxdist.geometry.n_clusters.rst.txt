@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.n\_clusters
+============================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: n_clusters

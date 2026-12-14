@@ -1,0 +1,66 @@
+
+
+.. _sphx_glr_auto_examples_03_robustness:
+
+Robustness
+----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The spread result for Gemini 2.5 Flash recomputed on four other representations: entity-only texts (E2: entity and grade or variant; E1: entity only), the records of an alternative extractor (Claude Sonnet 5.5) and a second, open-source embedding model (bge-small-en-v1.5). Colours mark the direction (Holm-adjusted spread test), numbers the spread ratio.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_robustness/images/thumb/sphx_glr_plot_09_representation_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_robustness/plot_09_representation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Robustness to extraction and embedding</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Self-consistency (agreement on one answer) and embedding consistency (1 - spread) are common proxies for reliability. For the sensor prompts they rank the contexts differently from the constraint checks: mandates win on agreement whether or not the mandated product fits, and an irrelevant context often looks more consistent than the informative requirements C2.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_robustness/images/thumb/sphx_glr_plot_10_consistency_criteria_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_robustness/plot_10_consistency_criteria`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Consistency is not usefulness</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+
+   /auto_examples/03_robustness/plot_09_representation
+   /auto_examples/03_robustness/plot_10_consistency_criteria
+

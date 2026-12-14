@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.constraints
+============================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: constraints

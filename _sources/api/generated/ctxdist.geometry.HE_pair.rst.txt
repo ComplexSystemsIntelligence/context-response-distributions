@@ -1,0 +1,6 @@
+﻿ctxdist.geometry.HE\_pair
+=========================
+
+.. currentmodule:: ctxdist.geometry
+
+.. autofunction:: HE_pair

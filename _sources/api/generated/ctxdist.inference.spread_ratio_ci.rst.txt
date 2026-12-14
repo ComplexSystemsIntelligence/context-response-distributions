@@ -1,0 +1,6 @@
+﻿ctxdist.inference.spread\_ratio\_ci
+===================================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: spread_ratio_ci

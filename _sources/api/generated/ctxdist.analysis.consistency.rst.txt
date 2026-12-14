@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.consistency
+============================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: consistency

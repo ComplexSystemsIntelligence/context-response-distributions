@@ -1,0 +1,6 @@
+﻿ctxdist.plots.cloud\_map
+========================
+
+.. currentmodule:: ctxdist.plots
+
+.. autofunction:: cloud_map

@@ -1,0 +1,6 @@
+﻿ctxdist.inference.split\_half\_floor
+====================================
+
+.. currentmodule:: ctxdist.inference
+
+.. autofunction:: split_half_floor

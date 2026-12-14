@@ -1,0 +1,6 @@
+﻿ctxdist.analysis.descriptors
+============================
+
+.. currentmodule:: ctxdist.analysis
+
+.. autofunction:: descriptors

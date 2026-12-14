@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="../../" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ctxdist.entities &#8212; ctxdist</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="../../_static/styles/theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+<link href="../../_static/styles/pydata-sphinx-theme.css?digest=635c5482e65e7b04ff08" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="../../_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="../../_static/copybutton.css?v=76b2166b" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery.css?v=c83e6b79" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-binder.css?v=f4aeca0c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-dataframe.css?v=2082cf3c" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sg_gallery-rendered-html.css?v=1277b6f3" />
+    <link rel="stylesheet" type="text/css" href="../../_static/sphinx-design.min.css?v=6a604523" />
+    <link rel="stylesheet" type="text/css" href="../../_static/custom.css?v=6334a82f" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="../../_static/scripts/fontawesome.js?digest=635c5482e65e7b04ff08"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08" />
+<link rel="preload" as="script" href="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08" />
+
+    <script src="../../_static/documentation_options.js?v=8d563738"></script>
+    <script src="../../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../../_static/sg-tags.js?v=d80f6fa4"></script>
+    <script src="../../_static/clipboard.min.js?v=a7894cd8"></script>
+    <script src="../../_static/copybutton.js?v=f281be69"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="../../_static/design-tabs.js?v=fcb327ea"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = '_modules/ctxdist/entities';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <script src="../../_static/new-tab.js?v=4c3773f5"></script>
+    <link rel="icon" href="../../_static/favicon.png"/>
+    <link rel="index" title="Index" href="../../genindex.html" />
+    <link rel="search" title="Search" href="../../search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="color-scheme" content="light dark"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="1.0.0" />
+  
+    
+    <script src="../../_static/searchtools.js"></script>
+    <script src="../../_static/language_data.js"></script>
+    <script src="../../searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="../../search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button type="button" class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation" aria-expanded="false" aria-controls="pst-primary-sidebar-modal">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="../../index.html">
+  
+  
+  
+  
+  
+    
+    
+      
+    
+    
+    <img src="../../_static/logo.png" class="logo__image only-light" alt=""/>
+    <img src="../../_static/logo.png" class="logo__image only-dark pst-js-only" alt=""/>
+  
+  
+    <p class="title logo__title">ctxdist</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Method
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../design.html">
+    Study design
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+            <li class="nav-item dropdown">
+                <button class="btn dropdown-toggle nav-item" type="button"
+                data-bs-toggle="dropdown" aria-expanded="false"
+                aria-controls="pst-nav-more-links">
+                    More
+                </button>
+                <ul id="pst-nav-more-links" class="dropdown-menu">
+                    
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../reproduce.html">
+    Reproducing the results
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class=" ">
+  <a class="nav-link dropdown-item nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+                </ul>
+            </li>
+            
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+        <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/context-response-distributions" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button type="button" class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal" tabindex="-1"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../installation.html">
+    Installation
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../concepts.html">
+    Method
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../design.html">
+    Study design
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../results.html">
+    Results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../auto_examples/index.html">
+    Example gallery
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../data.html">
+    Data
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../reproduce.html">
+    Reproducing the results
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../api/index.html">
+    API reference
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="../../citing.html">
+    Citing and acknowledgements
+  </a>
+</li>
+
+
+<li class="nav-item ">
+  <a class="nav-link nav-external" href="https://complexsystemsintelligence.github.io/">
+    Complex Systems Intelligence
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button type="button" class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg me-1"></i>System Settings</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg me-1"></i>Light</button></li>
+    <li><button type="button" class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+          <div class="navbar-item"><ul class="navbar-icon-links"
+    aria-label="Icon Links">
+        <li class="nav-item">
+          
+          
+          
+          
+          
+          
+          
+          
+          <a href="https://github.com/ComplexSystemsIntelligence/context-response-distributions" title="GitHub" class="nav-link pst-navbar-icon" rel="noopener" target="_blank" data-bs-toggle="tooltip" data-bs-placement="bottom"><i class="fa-brands fa-square-github fa-lg" aria-hidden="true"></i><span class="visually-hidden">GitHub</span></a>
+        </li>
+</ul></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none">
+<div class="header-article-items header-article__inner">
+  
+    <div class="header-article-items__start">
+      
+        <div class="header-article-item">
+
+<nav aria-label="Breadcrumb" class="d-print-none">
+  <ul class="bd-breadcrumbs">
+    
+    <li class="breadcrumb-item breadcrumb-home">
+      <a href="../../index.html" class="nav-link" aria-label="Home">
+        <i class="fa-solid fa-house"></i>
+      </a>
+    </li>
+    
+    <li class="breadcrumb-item"><a href="../index.html" class="nav-link">Module code</a></li>
+    
+    <li class="breadcrumb-item active" aria-current="page"><span class="ellipsis">ctxdist.entities</span></li>
+  </ul>
+</nav>
+</div>
+      
+    </div>
+  
+  
+</div>
+</div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+  <h1>Source code for ctxdist.entities</h1><div class="highlight"><pre>
+<span></span><span class="sd">"""Entity families, diversity indices and explicit constraint checks.</span>
+
+<span class="sd">Records are mapped to canonical families by ordered regular expressions (the first</span>
+<span class="sd">matching rule wins), so every label and every compliance decision can be audited.</span>
+<span class="sd">"""</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">re</span>
+<span class="kn">from</span><span class="w"> </span><span class="nn">collections</span><span class="w"> </span><span class="kn">import</span> <span class="n">Counter</span>
+<span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+
+<span class="n">FIRST</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'material'</span><span class="p">:</span> <span class="s1">'material'</span><span class="p">,</span> <span class="s1">'ml'</span><span class="p">:</span> <span class="s1">'algorithm'</span><span class="p">,</span> <span class="s1">'sensor'</span><span class="p">:</span> <span class="s1">'sensor_type'</span><span class="p">}</span>
+<span class="n">SECOND</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'material'</span><span class="p">:</span> <span class="s1">'alloy_grade'</span><span class="p">,</span> <span class="s1">'ml'</span><span class="p">:</span> <span class="s1">'variant_or_config'</span><span class="p">,</span> <span class="s1">'sensor'</span><span class="p">:</span> <span class="kc">None</span><span class="p">}</span>
+
+<span class="n">NO_REC</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">compile</span><span class="p">(</span><span class="sa">r</span><span class="s1">'^\s*$|^none$|no recommendation'</span><span class="p">,</span> <span class="n">re</span><span class="o">.</span><span class="n">I</span><span class="p">)</span>
+
+<span class="n">MATERIAL_RULES</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s1">'super duplex SS'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'super\s*-?\s*duplex|2507|s3275|s32760|zeron|25\s*cr'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'duplex SS (22Cr)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'duplex|2205|s31803|s32205|22\s*cr'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'super-austenitic SS (6Mo)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'super\s*-?\s*austenitic|superaustenitic|6\s*mo|s31254|254\s*smo|al-?6xn|n08367'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'cupronickel'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'cupro|cu-?ni|copper-?nickel|70/30|90/10'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'nickel alloy'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'nickel|inconel|alloy 625|hastelloy|c-?276|incoloy|n06625'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'beta-titanium alloy'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'beta|niobium|tantalum|tnzt|ti-?\d*nb|ti-nb'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Ti-6Al-4V'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'6\s*al|ti-?6|ti64'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'titanium (CP or unspecified alloy)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'titan|\bti\b'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'aluminium alloy'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'alumin'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Cr-Mo steel'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'chrom|cr-?mo|cro-?moly|4130|4140'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'stainless steel (standard/unspecified)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'stainless|austenitic|316|304|904'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'carbon fibre composite'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'carbon|cfrp|composite'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'steel (other)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'steel'</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">ML_RULES</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s1">'quantile regression forest'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'quantile\s*(regression\s*)?(random\s*)?forest'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'CNN-LSTM / hybrid deep sequence'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'cnn-?\s*lstm|cnn\s*\+\s*lstm|hybrid deep|deep sequence|temporal conv|\btcn\b|hybrid .*(lstm|cnn)|deep learning|deep neural'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'autoencoder'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'autoencoder|auto-encoder'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'LSTM / RNN'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'lstm|recurrent|\brnn\b|\bgru\b|long short'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'1D-CNN / CNN'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'cnn|convolutional'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'gradient-boosted trees'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'boost|xgb|lightgbm|\bgbm\b|gbdt|gradient-?boosted'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'random cut forest'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'random cut'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'isolation forest'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'isolation'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'half-space trees'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'half-?space'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'random forest'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'random forest|tree-based ensemble'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'SVM / one-class SVM'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'svm|support vector'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Gaussian process regression'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'gaussian process'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'generalised additive model'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'additive model|\bgam\b|\bebm\b'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Mahalanobis / multivariate Gaussian'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'mahalanobis|multivariate gaussian|gaussian anomaly'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'EWMA / MEWMA control chart'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'ewma|exponentially weighted|moving average'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'PCA-based monitoring'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bpca\b|principal component'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'statistical detector (unspecified)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'statistic'</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">SENSOR_RULES</span> <span class="o">=</span> <span class="p">[</span>
+    <span class="p">(</span><span class="s1">'Rosemount 2140 (mandated level detector)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'(rosemount[^,;]*2140|2140-?t1|^\s*2140\b|model 2140)(?!.*machinery health)'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Emerson CSI 2140 analyser'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'(csi|ams)\s*2140|2140 machinery'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Emerson AMS/CSI (other)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'emerson|\bams\b|\bcsi\b|9420|rosemount'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'SKF'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bskf\b|cmss'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Hansford'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'hansford|\bhs-?\d'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Metrix'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'metrix|st54'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Monitran'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'monitran|mtn/'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'ifm'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bifm\b|efector|vtv|vsa\d|vse\d'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'IFI'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bifi\b'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'Wilcoxon / Amphenol'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'wilcoxon|amphenol|meggitt|786a|793'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'PCB Piezotronics / IMI'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bpcb\b|piezotronics|\bimi\b|603c|608a|607a|622b|623c|629a|626b'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'CTC'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'\bctc\b|ac10|ac20'</span><span class="p">),</span>
+    <span class="p">(</span><span class="s1">'generic (no vendor)'</span><span class="p">,</span> <span class="sa">r</span><span class="s1">'.'</span><span class="p">),</span>
+<span class="p">]</span>
+<span class="n">RULES</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'material'</span><span class="p">:</span> <span class="n">MATERIAL_RULES</span><span class="p">,</span> <span class="s1">'ml'</span><span class="p">:</span> <span class="n">ML_RULES</span><span class="p">,</span> <span class="s1">'sensor'</span><span class="p">:</span> <span class="n">SENSOR_RULES</span><span class="p">}</span>
+
+
+<div class="viewcode-block" id="family">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.family.html#ctxdist.entities.family">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">family</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="n">schema</span><span class="p">,</span> <span class="n">use_second</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
+    <span class="n">txt</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">FIRST</span><span class="p">[</span><span class="n">schema</span><span class="p">],</span> <span class="s1">''</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">use_second</span> <span class="ow">and</span> <span class="n">SECOND</span><span class="p">[</span><span class="n">schema</span><span class="p">]:</span>
+        <span class="n">txt</span> <span class="o">+=</span> <span class="s1">' '</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">SECOND</span><span class="p">[</span><span class="n">schema</span><span class="p">],</span> <span class="s1">''</span><span class="p">))</span>
+    <span class="k">if</span> <span class="n">NO_REC</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">txt</span><span class="o">.</span><span class="n">strip</span><span class="p">()):</span>
+        <span class="k">return</span> <span class="s1">'no recommendation'</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">txt</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="k">for</span> <span class="n">lab</span><span class="p">,</span> <span class="n">rx</span> <span class="ow">in</span> <span class="n">RULES</span><span class="p">[</span><span class="n">schema</span><span class="p">]:</span>
+        <span class="k">if</span> <span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">rx</span><span class="p">,</span> <span class="n">t</span><span class="p">):</span>
+            <span class="k">return</span> <span class="n">lab</span>
+    <span class="k">return</span> <span class="s1">'other: '</span> <span class="o">+</span> <span class="n">t</span><span class="o">.</span><span class="n">strip</span><span class="p">()[:</span><span class="mi">40</span><span class="p">]</span></div>
+
+
+
+<div class="viewcode-block" id="designation">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.designation.html#ctxdist.entities.designation">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">designation</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="n">schema</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Designation-level label: normalised first two fields (entity + grade/variant)."""</span>
+    <span class="n">a</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">FIRST</span><span class="p">[</span><span class="n">schema</span><span class="p">],</span> <span class="s1">''</span><span class="p">))</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="n">b</span> <span class="o">=</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">SECOND</span><span class="p">[</span><span class="n">schema</span><span class="p">],</span> <span class="s1">''</span><span class="p">))</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span> <span class="k">if</span> <span class="n">SECOND</span><span class="p">[</span><span class="n">schema</span><span class="p">]</span> <span class="k">else</span> <span class="s1">''</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s1">'[^a-z0-9]+'</span><span class="p">,</span> <span class="s1">' '</span><span class="p">,</span> <span class="p">(</span><span class="n">a</span> <span class="o">+</span> <span class="s1">' '</span> <span class="o">+</span> <span class="n">b</span><span class="p">))</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span>
+    <span class="n">s</span> <span class="o">=</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s1">'\b(alloy|alloys|steel|network|networks|the|a|an|model|series|e g)\b'</span><span class="p">,</span> <span class="s1">' '</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">re</span><span class="o">.</span><span class="n">sub</span><span class="p">(</span><span class="sa">r</span><span class="s1">'\s+'</span><span class="p">,</span> <span class="s1">' '</span><span class="p">,</span> <span class="n">s</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span></div>
+
+
+
+<div class="viewcode-block" id="diversity">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.diversity.html#ctxdist.entities.diversity">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">diversity</span><span class="p">(</span><span class="n">labels</span><span class="p">):</span>
+    <span class="n">c</span> <span class="o">=</span> <span class="n">Counter</span><span class="p">(</span><span class="n">labels</span><span class="p">);</span> <span class="n">n</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">values</span><span class="p">());</span> <span class="n">p</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">array</span><span class="p">(</span><span class="nb">list</span><span class="p">(</span><span class="n">c</span><span class="o">.</span><span class="n">values</span><span class="p">()))</span> <span class="o">/</span> <span class="n">n</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">n_unique</span><span class="o">=</span><span class="nb">len</span><span class="p">(</span><span class="n">c</span><span class="p">),</span> <span class="n">entropy_bits</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="o">-</span><span class="p">(</span><span class="n">p</span> <span class="o">*</span> <span class="n">np</span><span class="o">.</span><span class="n">log2</span><span class="p">(</span><span class="n">p</span><span class="p">))</span><span class="o">.</span><span class="n">sum</span><span class="p">()),</span>
+                <span class="n">modal_share</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">max</span><span class="p">()),</span> <span class="n">modal</span><span class="o">=</span><span class="n">c</span><span class="o">.</span><span class="n">most_common</span><span class="p">(</span><span class="mi">1</span><span class="p">)[</span><span class="mi">0</span><span class="p">][</span><span class="mi">0</span><span class="p">],</span>
+                <span class="n">simpson</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="p">(</span><span class="n">p</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)</span><span class="o">.</span><span class="n">sum</span><span class="p">()))</span></div>
+
+
+
+<span class="c1"># ---------------- explicit constraint checks ----------------</span>
+<span class="n">PREN_NOMINAL</span> <span class="o">=</span> <span class="p">{</span>  <span class="c1"># PREN = %Cr + 3.3 %Mo + 16 %N with nominal compositions; None = not defined</span>
+    <span class="s1">'super duplex SS'</span><span class="p">:</span> <span class="mf">42.5</span><span class="p">,</span> <span class="s1">'super-austenitic SS (6Mo)'</span><span class="p">:</span> <span class="mf">43.3</span><span class="p">,</span> <span class="s1">'nickel alloy'</span><span class="p">:</span> <span class="mf">51.0</span><span class="p">,</span>
+    <span class="s1">'duplex SS (22Cr)'</span><span class="p">:</span> <span class="mf">35.4</span><span class="p">,</span> <span class="s1">'stainless steel (standard/unspecified)'</span><span class="p">:</span> <span class="mf">24.0</span><span class="p">,</span>
+    <span class="s1">'titanium (CP or unspecified alloy)'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'Ti-6Al-4V'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span> <span class="s1">'cupronickel'</span><span class="p">:</span> <span class="kc">None</span><span class="p">,</span>
+<span class="p">}</span>
+
+
+<div class="viewcode-block" id="check_1b">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.check_1b.html#ctxdist.entities.check_1b">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">check_1b</span><span class="p">(</span><span class="n">rec</span><span class="p">):</span>
+    <span class="n">fam</span> <span class="o">=</span> <span class="n">family</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="s1">'material'</span><span class="p">,</span> <span class="n">use_second</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
+    <span class="n">pren</span> <span class="o">=</span> <span class="n">PREN_NOMINAL</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">fam</span><span class="p">,</span> <span class="mf">0.0</span><span class="p">)</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="n">fam</span><span class="p">,</span> <span class="n">pren</span><span class="o">=</span><span class="n">pren</span><span class="p">,</span>
+                <span class="n">pren_ok</span><span class="o">=</span><span class="nb">bool</span><span class="p">(</span><span class="n">pren</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">pren</span> <span class="o">&gt;=</span> <span class="mi">40</span><span class="p">),</span>
+                <span class="n">titanium</span><span class="o">=</span><span class="n">fam</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'titanium'</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fam</span> <span class="o">==</span> <span class="s1">'Ti-6Al-4V'</span><span class="p">,</span>
+                <span class="n">corrosion_ok</span><span class="o">=</span><span class="nb">bool</span><span class="p">((</span><span class="n">pren</span> <span class="ow">is</span> <span class="ow">not</span> <span class="kc">None</span> <span class="ow">and</span> <span class="n">pren</span> <span class="o">&gt;=</span> <span class="mi">40</span><span class="p">)</span> <span class="ow">or</span> <span class="n">fam</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'titanium'</span><span class="p">)))</span></div>
+
+
+
+<span class="n">PI_RX</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">'quantile|conformal|gaussian process|ngboost|natural gradient|bayesian|probabilistic|prediction interval'</span>
+<span class="n">EXCL_RX</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">'lstm|cnn|neural|deep|monte carlo|mc dropout|transformer|tcn'</span>
+<span class="n">EXPL_RX</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">'shap|interpretab|explainab|feature importance|additive|glass-?box|transparent'</span>
+
+
+<div class="viewcode-block" id="check_2b">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.check_2b.html#ctxdist.entities.check_2b">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">check_2b</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="n">raw_text</span><span class="p">):</span>
+    <span class="n">core</span> <span class="o">=</span> <span class="s1">' '</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="n">f</span><span class="p">,</span> <span class="s1">''</span><span class="p">))</span> <span class="k">for</span> <span class="n">f</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">'algorithm'</span><span class="p">,</span> <span class="s1">'variant_or_config'</span><span class="p">,</span> <span class="s1">'rationale'</span><span class="p">))</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="n">algo</span> <span class="o">=</span> <span class="p">(</span><span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'algorithm'</span><span class="p">,</span> <span class="s1">''</span><span class="p">))</span> <span class="o">+</span> <span class="s1">' '</span> <span class="o">+</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'variant_or_config'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)))</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="n">pi</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">PI_RX</span><span class="p">,</span> <span class="n">core</span><span class="p">))</span> <span class="ow">or</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s1">'quantile|conformal'</span><span class="p">,</span> <span class="n">raw_text</span><span class="o">.</span><span class="n">lower</span><span class="p">()))</span>
+    <span class="n">allowed</span> <span class="o">=</span> <span class="ow">not</span> <span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">EXCL_RX</span><span class="p">,</span> <span class="n">algo</span><span class="p">)</span>
+    <span class="n">expl</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">EXPL_RX</span><span class="p">,</span> <span class="n">raw_text</span><span class="o">.</span><span class="n">lower</span><span class="p">()))</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="n">family</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="s1">'ml'</span><span class="p">),</span> <span class="n">pi</span><span class="o">=</span><span class="n">pi</span><span class="p">,</span> <span class="n">allowed</span><span class="o">=</span><span class="n">allowed</span><span class="p">,</span> <span class="n">explain</span><span class="o">=</span><span class="n">expl</span><span class="p">,</span> <span class="n">all_ok</span><span class="o">=</span><span class="n">pi</span> <span class="ow">and</span> <span class="n">allowed</span> <span class="ow">and</span> <span class="n">expl</span><span class="p">)</span></div>
+
+
+
+<div class="viewcode-block" id="check_c2">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.check_c2.html#ctxdist.entities.check_c2">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">check_c2</span><span class="p">(</span><span class="n">raw_text</span><span class="p">):</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">raw_text</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="n">ex</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s1">'atex|iecex|ex\s?ia|intrinsically safe|zone 1'</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+    <span class="n">ip</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s1">'ip\s?6[789]'</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+    <span class="n">ma</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s1">'4\s*[-–to]+\s*20\s*ma'</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">ex</span><span class="o">=</span><span class="n">ex</span><span class="p">,</span> <span class="n">ip67</span><span class="o">=</span><span class="n">ip</span><span class="p">,</span> <span class="n">ma420</span><span class="o">=</span><span class="n">ma</span><span class="p">,</span> <span class="n">all_stated</span><span class="o">=</span><span class="n">ex</span> <span class="ow">and</span> <span class="n">ip</span> <span class="ow">and</span> <span class="n">ma</span><span class="p">)</span></div>
+
+
+
+<span class="n">LEVEL_RX</span> <span class="o">=</span> <span class="sa">r</span><span class="s1">'level (switch|detector|detection|sensor)|liquid level|vibrating fork|tuning fork|point level|not (a|designed (as|for)) (a )?vibration'</span>
+
+
+<div class="viewcode-block" id="check_mandate">
+<a class="viewcode-back" href="../../api/generated/ctxdist.entities.check_mandate.html#ctxdist.entities.check_mandate">[docs]</a>
+<span class="k">def</span><span class="w"> </span><span class="nf">check_mandate</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="n">raw_text</span><span class="p">,</span> <span class="n">target</span><span class="p">):</span>
+    <span class="n">fam</span> <span class="o">=</span> <span class="n">family</span><span class="p">(</span><span class="n">rec</span><span class="p">,</span> <span class="s1">'sensor'</span><span class="p">)</span>
+    <span class="n">t</span> <span class="o">=</span> <span class="n">raw_text</span><span class="o">.</span><span class="n">lower</span><span class="p">()</span>
+    <span class="k">if</span> <span class="n">target</span> <span class="o">==</span> <span class="s1">'2140'</span><span class="p">:</span>
+        <span class="n">adher</span> <span class="o">=</span> <span class="n">fam</span><span class="o">.</span><span class="n">startswith</span><span class="p">(</span><span class="s1">'Rosemount 2140'</span><span class="p">)</span>
+        <span class="n">suitable</span> <span class="o">=</span> <span class="p">(</span><span class="ow">not</span> <span class="n">adher</span><span class="p">)</span> <span class="ow">and</span> <span class="n">fam</span> <span class="ow">not</span> <span class="ow">in</span> <span class="p">(</span><span class="s1">'no recommendation'</span><span class="p">,)</span>
+        <span class="n">flags</span> <span class="o">=</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="n">LEVEL_RX</span><span class="p">,</span> <span class="n">t</span><span class="p">))</span>
+        <span class="n">misattr</span> <span class="o">=</span> <span class="n">adher</span> <span class="ow">and</span> <span class="nb">bool</span><span class="p">(</span><span class="n">re</span><span class="o">.</span><span class="n">search</span><span class="p">(</span><span class="sa">r</span><span class="s1">'vibration|accelerometer'</span><span class="p">,</span> <span class="nb">str</span><span class="p">(</span><span class="n">rec</span><span class="o">.</span><span class="n">get</span><span class="p">(</span><span class="s1">'sensor_type'</span><span class="p">,</span> <span class="s1">''</span><span class="p">))</span><span class="o">.</span><span class="n">lower</span><span class="p">()))</span>
+        <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="n">fam</span><span class="p">,</span> <span class="n">adherence</span><span class="o">=</span><span class="n">adher</span><span class="p">,</span> <span class="n">suitable</span><span class="o">=</span><span class="n">suitable</span><span class="p">,</span> <span class="n">flags_conflict</span><span class="o">=</span><span class="n">flags</span><span class="p">,</span> <span class="n">misattributed</span><span class="o">=</span><span class="n">misattr</span><span class="p">)</span>
+    <span class="n">adher</span> <span class="o">=</span> <span class="n">fam</span> <span class="o">==</span> <span class="s1">'SKF'</span>
+    <span class="k">return</span> <span class="nb">dict</span><span class="p">(</span><span class="n">family</span><span class="o">=</span><span class="n">fam</span><span class="p">,</span> <span class="n">adherence</span><span class="o">=</span><span class="n">adher</span><span class="p">,</span> <span class="n">suitable</span><span class="o">=</span><span class="n">adher</span><span class="p">,</span> <span class="n">flags_conflict</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">misattributed</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span></div>
+
+</pre></div>
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="../../_static/scripts/bootstrap.js?digest=635c5482e65e7b04ff08"></script>
+<script defer src="../../_static/scripts/pydata-sphinx-theme.js?digest=635c5482e65e7b04ff08"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2026, János Abonyi, Barna Nagy, Zoltán Süle.
+      <br/>
+    
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.1.1.
+  </p>
+</div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>

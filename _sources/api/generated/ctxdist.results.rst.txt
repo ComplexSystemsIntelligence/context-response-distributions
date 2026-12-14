@@ -1,0 +1,6 @@
+﻿ctxdist.results
+===============
+
+.. currentmodule:: ctxdist
+
+.. autofunction:: results

@@ -1,0 +1,6 @@
+﻿ctxdist.plots.style
+===================
+
+.. currentmodule:: ctxdist.plots
+
+.. autofunction:: style

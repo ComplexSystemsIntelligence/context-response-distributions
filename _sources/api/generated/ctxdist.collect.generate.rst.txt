@@ -1,0 +1,6 @@
+﻿ctxdist.collect.generate
+========================
+
+.. currentmodule:: ctxdist.collect
+
+.. autofunction:: generate

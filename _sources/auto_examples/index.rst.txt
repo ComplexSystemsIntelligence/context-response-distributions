@@ -1,0 +1,277 @@
+:orphan:
+
+Example gallery
+===============
+
+Runnable examples of :mod:`ctxdist`: the method step by step on the study data, every figure
+of the results, and the robustness checks. Each example can be downloaded as a Python script
+or a Jupyter notebook.
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+The method step by step
+-----------------------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The study asks seven selection questions, each with and without context, to four generators. ctxdist.Study gives access to every prompt, raw answer, structured record and embedding by generator and condition.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_01_study_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_01_study`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Prompts, answers and records</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Each answer is a point in a 3072-dimensional embedding space. A two-dimensional map by classical multidimensional scaling of the cosine dissimilarities shows how a context moves the cloud. The labels name the most frequent entity families of each cloud (with counts).">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_02_response_clouds_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_02_response_clouds`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Response clouds: expansion and contraction</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="ctxdist.pair_stats computes every descriptor of a baseline and a contextual cloud: question similarity A, spread S, local log-radius L, MST edge entropy H_E, DBSCAN cluster count K and the relative changes.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_03_descriptors_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_03_descriptors`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Descriptors of a pair of clouds</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Forty answers per prompt give a noisy picture of a distribution. Label-permutation tests ask whether two clouds differ more than random relabelling would produce; the split-half floor shows how much the spread changes between two halves of the same baseline.">
+
+.. only:: html
+
+  .. image:: /auto_examples/01_method/images/thumb/sphx_glr_plot_04_tests_and_floors_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/01_method/plot_04_tests_and_floors`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Two-sample tests and noise floors</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Results
+-------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Spread ratio S_C/S_0 with its 95% bootstrap interval for every generator and comparison. Filled markers: the Holm-adjusted permutation test of the spread change is significant; open markers: it is not. The table is results/spread_all_generators.csv (recompute it with ctxdist.analysis.spread_table).">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_05_spread_across_generators_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_05_spread_across_generators`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Context moves spread in both directions</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Whatever the direction of the spread change, the answers met the stated requirements more often with context. The checks are explicit rules (ctxdist.entities): PREN of at least 40 or titanium for 1b, prediction intervals with an allowed model class and an explanation for 2b, and an Ex rating, IP67 and a 4-20 mA output stated for C2.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_06_constraints_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_06_constraints`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Constraint satisfaction rises</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The irrelevant notes C4, C6 and C7 (two of them as long as the informative context C2) moved the distribution far less than informative context, and rarely changed the spread.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_07_irrelevant_context_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_07_irrelevant_context`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Irrelevant context changes little</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The spread ratio follows the entity-level diversity of the answers: when context increases the number and evenness of recommended families, the cloud expands. The direction also follows how concentrated the baseline was: expansions start from baselines dominated by one family.">
+
+.. only:: html
+
+  .. image:: /auto_examples/02_results/images/thumb/sphx_glr_plot_08_entities_and_spread_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/02_results/plot_08_entities_and_spread`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">What the direction depends on</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+Robustness
+----------
+
+
+.. raw:: html
+
+  <div id='sg-tag-list' class='sphx-glr-tag-list'></div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbnails">
+
+.. thumbnail-parent-div-open
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="The spread result for Gemini 2.5 Flash recomputed on four other representations: entity-only texts (E2: entity and grade or variant; E1: entity only), the records of an alternative extractor (Claude Sonnet 5.5) and a second, open-source embedding model (bge-small-en-v1.5). Colours mark the direction (Holm-adjusted spread test), numbers the spread ratio.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_robustness/images/thumb/sphx_glr_plot_09_representation_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_robustness/plot_09_representation`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Robustness to extraction and embedding</div>
+    </div>
+
+
+.. raw:: html
+
+    <div class="sphx-glr-thumbcontainer" tooltip="Self-consistency (agreement on one answer) and embedding consistency (1 - spread) are common proxies for reliability. For the sensor prompts they rank the contexts differently from the constraint checks: mandates win on agreement whether or not the mandated product fits, and an irrelevant context often looks more consistent than the informative requirements C2.">
+
+.. only:: html
+
+  .. image:: /auto_examples/03_robustness/images/thumb/sphx_glr_plot_10_consistency_criteria_thumb.png
+    :alt:
+
+  :doc:`/auto_examples/03_robustness/plot_10_consistency_criteria`
+
+.. raw:: html
+
+      <div class="sphx-glr-thumbnail-title">Consistency is not usefulness</div>
+    </div>
+
+
+.. thumbnail-parent-div-close
+
+.. raw:: html
+
+    </div>
+
+
+.. toctree::
+   :hidden:
+   :includehidden:
+
+
+   /auto_examples/01_method/index.rst
+   /auto_examples/02_results/index.rst
+   /auto_examples/03_robustness/index.rst
+
+
+
+.. only:: html
+
+ .. rst-class:: sphx-glr-signature
+
+    `Gallery generated by Sphinx-Gallery <https://sphinx-gallery.github.io>`_

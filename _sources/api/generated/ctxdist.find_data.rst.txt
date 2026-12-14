@@ -1,0 +1,6 @@
+﻿ctxdist.find\_data
+==================
+
+.. currentmodule:: ctxdist
+
+.. autofunction:: find_data
