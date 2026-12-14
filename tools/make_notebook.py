@@ -45,7 +45,7 @@ This notebook contains the complete implementation of the analysis and recompute
 (J. Abonyi, B. Nagy, Z. Süle, Journal of Intelligent Information Systems) from the archived data:
 2 920 answers of four generators to 19 prompts, their structured records and embeddings. No model API is called.
 
-![pipeline](https://raw.githubusercontent.com/{REPO}/main/docs/_static/pipeline.png)
+![pipeline](https://raw.githubusercontent.com/{REPO}/main/docs/_static/method_pipeline.png)
 
 The first cell fetches the repository when the data are not present (as in Colab). A full run, with 2000 permutations
 and 2000 bootstrap replicates per comparison, takes about ten minutes."""),

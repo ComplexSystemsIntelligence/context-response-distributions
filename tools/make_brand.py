@@ -101,7 +101,7 @@ def pipeline():
     box(ax, 8.75, 0.6, 2.55, 1.55, "7  Interpret", "how the distribution\nmoved, next to whether\nthe answers satisfy\nthe context", VERM)
     arrow(ax, 8.3, 1.37, 8.7, 1.37)
     arrow(ax, 11.5, 1.37, 11.35, 1.37)
-    fig.savefig(os.path.join(OUT, "pipeline.png"), dpi=110, bbox_inches="tight", pad_inches=0.08)
+    fig.savefig(os.path.join(OUT, "method_pipeline.png"), dpi=110, bbox_inches="tight", pad_inches=0.08)
     plt.close(fig)
 
 

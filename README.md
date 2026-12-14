@@ -24,7 +24,7 @@ the article
 
 ## The method
 
-<p align="center"><img src="https://raw.githubusercontent.com/ComplexSystemsIntelligence/context-response-distributions/main/docs/_static/pipeline.png" alt="From prompts to response clouds" width="100%"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ComplexSystemsIntelligence/context-response-distributions/main/docs/_static/method_pipeline.png" alt="From prompts to response clouds" width="100%"></p>
 
 Each prompt (a bare question, or the same question with context) is answered 40 times. An extractor
 reduces every answer to a structured record (material, method or sensor with its key property), the

@@ -1,7 +1,7 @@
 Method
 ======
 
-.. image:: _static/pipeline.png
+.. image:: _static/method_pipeline.png
    :alt: From prompts to response clouds
    :class: fc-figure
 
