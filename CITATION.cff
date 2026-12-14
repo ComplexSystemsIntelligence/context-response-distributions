@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "How context shapes LLM recommendations: data and code"
+authors:
+  - family-names: Abonyi
+    given-names: János
+    affiliation: "University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network"
+  - family-names: Nagy
+    given-names: Barna
+    affiliation: "HUN-REN-PE Process Engineering Research Group; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia"
+  - family-names: Süle
+    given-names: Zoltán
+    affiliation: "University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network"
+version: 1.0.0
+date-released: 2026-12-14
+license: MIT

@@ -1,0 +1,601 @@
+2026-12-13T23:35:50 retry 1 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:35:51 retry 2 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:35:54 retry 3 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:35:59 retry 4 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:36:08 retry 5 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:36:25 retry 6 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:36:58 retry 7 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:38:03 retry 8 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:39:34 retry 9 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:41:05 retry 10 RuntimeError 400 {"type":"error","error":{"type":"invalid_request_error","message":"tool_choice: type \"tool\" and \"any\" are not supported for this model."},"request_id":"
+2026-12-13T23:44:47 === stage gen:claude-sonnet-5-5
+2026-12-13T23:44:59 === stage gen:gemma-4-31b-it
+2026-12-13T23:45:04 gen claude-sonnet-5-5 1a__base 40
+2026-12-13T23:45:18 === stage gen:gemini-2.5-flash
+2026-12-13T23:45:22 gen gemini-2.5-flash 3__C5 40
+2026-12-13T23:45:29 gen gemini-2.5-flash 3__C6 40
+2026-12-13T23:45:34 gen gemini-2.5-flash 3__C7 40
+2026-12-13T23:45:34 === done gen:gemini-2.5-flash
+2026-12-13T23:45:34 === stage ext:gemini-2.5-flash
+2026-12-13T23:45:38 ext gemini newdata/ext_gemini-2.5-flash.json 3__C5
+2026-12-13T23:45:41 ext gemini newdata/ext_gemini-2.5-flash.json 3__C6
+2026-12-13T23:45:46 ext gemini newdata/ext_gemini-2.5-flash.json 3__C7
+2026-12-13T23:45:46 === done ext:gemini-2.5-flash
+2026-12-13T23:45:46 === stage extalt
+2026-12-13T23:45:54 ext claude newdata/extalt_claude_on_gemini.json 1a__base
+2026-12-13T23:46:03 ext claude newdata/extalt_claude_on_gemini.json 1a__ctx
+2026-12-13T23:46:03 gen claude-sonnet-5-5 1a__ctx 40
+2026-12-13T23:46:10 ext claude newdata/extalt_claude_on_gemini.json 1b__base
+2026-12-13T23:46:19 ext claude newdata/extalt_claude_on_gemini.json 1b__ctx
+2026-12-13T23:46:27 ext claude newdata/extalt_claude_on_gemini.json 1c__base
+2026-12-13T23:46:29 gen claude-sonnet-5-5 1b__base 40
+2026-12-13T23:46:36 ext claude newdata/extalt_claude_on_gemini.json 1c__ctx
+2026-12-13T23:46:47 ext claude newdata/extalt_claude_on_gemini.json 2a__base
+2026-12-13T23:47:01 ext claude newdata/extalt_claude_on_gemini.json 2a__ctx
+2026-12-13T23:47:08 gen gemma-4-31b-it 1a__base 40
+2026-12-13T23:47:10 ext claude newdata/extalt_claude_on_gemini.json 2b__base
+2026-12-13T23:47:21 ext claude newdata/extalt_claude_on_gemini.json 2b__ctx
+2026-12-13T23:47:29 ext claude newdata/extalt_claude_on_gemini.json 2c__base
+2026-12-13T23:47:34 gen claude-sonnet-5-5 1b__ctx 40
+2026-12-13T23:47:40 ext claude newdata/extalt_claude_on_gemini.json 2c__ctx
+2026-12-13T23:47:50 ext claude newdata/extalt_claude_on_gemini.json 3__C1
+2026-12-13T23:48:00 ext claude newdata/extalt_claude_on_gemini.json 3__C2
+2026-12-13T23:48:01 gen claude-sonnet-5-5 1c__base 40
+2026-12-13T23:48:09 ext claude newdata/extalt_claude_on_gemini.json 3__C3
+2026-12-13T23:48:18 ext claude newdata/extalt_claude_on_gemini.json 3__C4
+2026-12-13T23:48:26 ext claude newdata/extalt_claude_on_gemini.json 3__C5
+2026-12-13T23:48:35 ext claude newdata/extalt_claude_on_gemini.json 3__C6
+2026-12-13T23:48:44 ext claude newdata/extalt_claude_on_gemini.json 3__C7
+2026-12-13T23:48:44 === done extalt
+2026-12-13T23:49:01 gen claude-sonnet-5-5 1c__ctx 40
+2026-12-13T23:49:36 gen claude-sonnet-5-5 2a__base 40
+2026-12-13T23:50:24 gen claude-sonnet-5-5 2a__ctx 40
+2026-12-13T23:51:03 gen claude-sonnet-5-5 2b__base 40
+2026-12-13T23:51:47 gen claude-sonnet-5-5 2b__ctx 40
+2026-12-13T23:52:13 gen gemma-4-31b-it 1a__ctx 40
+2026-12-13T23:52:18 gen claude-sonnet-5-5 2c__base 40
+2026-12-13T23:53:04 gen claude-sonnet-5-5 2c__ctx 40
+2026-12-13T23:53:41 gen gemma-4-31b-it 1b__base 40
+2026-12-13T23:54:07 gen claude-sonnet-5-5 3__C1 40
+2026-12-13T23:56:00 gen claude-sonnet-5-5 3__C2 40
+2026-12-13T23:56:48 gen claude-sonnet-5-5 3__C3 40
+2026-12-13T23:57:11 gen gemma-4-31b-it 1b__ctx 40
+2026-12-13T23:57:46 gen claude-sonnet-5-5 3__C4 40
+2026-12-13T23:58:37 gen claude-sonnet-5-5 3__C5 40
+2026-12-13T23:58:37 gen gemma-4-31b-it 1c__base 40
+2026-12-13T23:59:30 gen claude-sonnet-5-5 3__C6 40
+2026-12-14T00:00:09 gen claude-sonnet-5-5 3__C7 40
+2026-12-14T00:00:09 === done gen:claude-sonnet-5-5
+2026-12-14T00:00:09 === stage ext:claude-sonnet-5-5
+2026-12-14T00:00:16 ext gemini newdata/ext_claude-sonnet-5-5.json 1a__base
+2026-12-14T00:00:19 ext gemini newdata/ext_claude-sonnet-5-5.json 1a__ctx
+2026-12-14T00:00:23 ext gemini newdata/ext_claude-sonnet-5-5.json 1b__base
+2026-12-14T00:00:27 ext gemini newdata/ext_claude-sonnet-5-5.json 1b__ctx
+2026-12-14T00:00:31 ext gemini newdata/ext_claude-sonnet-5-5.json 1c__base
+2026-12-14T00:00:35 ext gemini newdata/ext_claude-sonnet-5-5.json 1c__ctx
+2026-12-14T00:00:39 ext gemini newdata/ext_claude-sonnet-5-5.json 2a__base
+2026-12-14T00:00:44 ext gemini newdata/ext_claude-sonnet-5-5.json 2a__ctx
+2026-12-14T00:00:47 ext gemini newdata/ext_claude-sonnet-5-5.json 2b__base
+2026-12-14T00:00:52 ext gemini newdata/ext_claude-sonnet-5-5.json 2b__ctx
+2026-12-14T00:00:56 ext gemini newdata/ext_claude-sonnet-5-5.json 2c__base
+2026-12-14T00:01:00 ext gemini newdata/ext_claude-sonnet-5-5.json 2c__ctx
+2026-12-14T00:01:04 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C1
+2026-12-14T00:01:08 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C2
+2026-12-14T00:01:12 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C3
+2026-12-14T00:01:16 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C4
+2026-12-14T00:01:20 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C5
+2026-12-14T00:01:25 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C6
+2026-12-14T00:01:29 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C7
+2026-12-14T00:01:29 === done ext:claude-sonnet-5-5
+2026-12-14T00:07:41 === stage gen:gemini-3.5-flash-lite
+2026-12-14T00:07:45 gen gemini-3.5-flash-lite 1a__base 40
+2026-12-14T00:07:52 gen gemini-3.5-flash-lite 1a__ctx 40
+2026-12-14T00:07:56 gen gemini-3.5-flash-lite 1b__base 40
+2026-12-14T00:08:03 gen gemini-3.5-flash-lite 1b__ctx 40
+2026-12-14T00:08:08 gen gemini-3.5-flash-lite 1c__base 40
+2026-12-14T00:08:10 gen gemma-4-31b-it 1c__ctx 40
+2026-12-14T00:08:16 gen gemini-3.5-flash-lite 1c__ctx 40
+2026-12-14T00:08:20 gen gemini-3.5-flash-lite 2a__base 40
+2026-12-14T00:08:27 gen gemini-3.5-flash-lite 2a__ctx 40
+2026-12-14T00:08:31 gen gemini-3.5-flash-lite 2b__base 40
+2026-12-14T00:08:38 gen gemini-3.5-flash-lite 2b__ctx 40
+2026-12-14T00:08:44 gen gemini-3.5-flash-lite 2c__base 40
+2026-12-14T00:08:50 gen gemini-3.5-flash-lite 2c__ctx 40
+2026-12-14T00:08:57 gen gemini-3.5-flash-lite 3__C1 40
+2026-12-14T00:09:04 gen gemini-3.5-flash-lite 3__C2 40
+2026-12-14T00:09:08 gen gemini-3.5-flash-lite 3__C3 40
+2026-12-14T00:09:14 gen gemini-3.5-flash-lite 3__C4 40
+2026-12-14T00:09:14 === done gen:gemini-3.5-flash-lite
+2026-12-14T00:09:14 === stage ext:gemini-3.5-flash-lite
+2026-12-14T00:09:17 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1a__base
+2026-12-14T00:09:21 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1a__ctx
+2026-12-14T00:09:24 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1b__base
+2026-12-14T00:09:28 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1b__ctx
+2026-12-14T00:09:33 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1c__base
+2026-12-14T00:09:36 ext gemini newdata/ext_gemini-3.5-flash-lite.json 1c__ctx
+2026-12-14T00:09:40 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2a__base
+2026-12-14T00:09:44 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2a__ctx
+2026-12-14T00:09:48 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2b__base
+2026-12-14T00:09:51 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2b__ctx
+2026-12-14T00:09:55 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2c__base
+2026-12-14T00:10:00 ext gemini newdata/ext_gemini-3.5-flash-lite.json 2c__ctx
+2026-12-14T00:10:04 ext gemini newdata/ext_gemini-3.5-flash-lite.json 3__C1
+2026-12-14T00:10:07 ext gemini newdata/ext_gemini-3.5-flash-lite.json 3__C2
+2026-12-14T00:10:10 ext gemini newdata/ext_gemini-3.5-flash-lite.json 3__C3
+2026-12-14T00:10:13 ext gemini newdata/ext_gemini-3.5-flash-lite.json 3__C4
+2026-12-14T00:10:13 === done ext:gemini-3.5-flash-lite
+2026-12-14T00:10:14 gen gemma-4-31b-it 2a__base 40
+2026-12-14T00:13:41 gen gemma-4-31b-it 2a__ctx 40
+2026-12-14T00:15:45 gen gemma-4-31b-it 2b__base 40
+2026-12-14T00:20:51 gen gemma-4-31b-it 2b__ctx 40
+2026-12-14T00:22:54 gen gemma-4-31b-it 2c__base 40
+2026-12-14T00:24:55 === stage embed
+2026-12-14T00:24:56 embed check__1b__base (8, 3072)
+2026-12-14T00:24:56 continuity cos [0.9999210238456726, 0.9999229907989502, 0.9999459981918335, 0.999925971031189, 0.9999369978904724, 0.99993497133255, 0.9999539852142334, 0.9999229907989502]
+2026-12-14T00:24:57 embed altext__1a__base (40, 3072)
+2026-12-14T00:24:58 embed altext__1a__ctx (40, 3072)
+2026-12-14T00:25:00 embed altext__1b__base (40, 3072)
+2026-12-14T00:25:01 embed altext__1b__ctx (40, 3072)
+2026-12-14T00:25:03 embed altext__1c__base (40, 3072)
+2026-12-14T00:25:04 embed altext__1c__ctx (40, 3072)
+2026-12-14T00:25:06 embed altext__2a__base (40, 3072)
+2026-12-14T00:25:07 embed altext__2a__ctx (40, 3072)
+2026-12-14T00:25:09 embed altext__2b__base (40, 3072)
+2026-12-14T00:25:11 embed altext__2b__ctx (40, 3072)
+2026-12-14T00:25:13 embed altext__2c__base (40, 3072)
+2026-12-14T00:25:16 embed altext__2c__ctx (40, 3072)
+2026-12-14T00:25:17 embed altext__3__C1 (40, 3072)
+2026-12-14T00:25:19 embed altext__3__C2 (40, 3072)
+2026-12-14T00:25:21 embed altext__3__C3 (40, 3072)
+2026-12-14T00:25:22 embed altext__3__C4 (40, 3072)
+2026-12-14T00:25:24 embed altext__3__C5 (40, 3072)
+2026-12-14T00:25:26 embed altext__3__C6 (40, 3072)
+2026-12-14T00:25:27 embed altext__3__C7 (40, 3072)
+2026-12-14T00:25:29 embed QC__all (19, 3072)
+2026-12-14T00:25:30 embed entE1__gemini-2.5-flash__1a__base (40, 3072)
+2026-12-14T00:25:32 embed entE2__gemini-2.5-flash__1a__base (40, 3072)
+2026-12-14T00:25:34 embed entE1__gemini-2.5-flash__1a__ctx (40, 3072)
+2026-12-14T00:25:36 embed entE2__gemini-2.5-flash__1a__ctx (40, 3072)
+2026-12-14T00:25:38 embed entE1__gemini-2.5-flash__1b__base (40, 3072)
+2026-12-14T00:25:40 embed entE2__gemini-2.5-flash__1b__base (40, 3072)
+2026-12-14T00:25:42 embed entE1__gemini-2.5-flash__1b__ctx (40, 3072)
+2026-12-14T00:25:45 embed entE2__gemini-2.5-flash__1b__ctx (40, 3072)
+2026-12-14T00:25:47 embed entE1__gemini-2.5-flash__1c__base (40, 3072)
+2026-12-14T00:25:49 embed entE2__gemini-2.5-flash__1c__base (40, 3072)
+2026-12-14T00:25:51 embed entE1__gemini-2.5-flash__1c__ctx (40, 3072)
+2026-12-14T00:25:53 embed entE2__gemini-2.5-flash__1c__ctx (40, 3072)
+2026-12-14T00:25:55 embed entE1__gemini-2.5-flash__2a__base (40, 3072)
+2026-12-14T00:25:57 embed entE2__gemini-2.5-flash__2a__base (40, 3072)
+2026-12-14T00:25:59 embed entE1__gemini-2.5-flash__2a__ctx (40, 3072)
+2026-12-14T00:26:01 embed entE2__gemini-2.5-flash__2a__ctx (40, 3072)
+2026-12-14T00:26:03 embed entE1__gemini-2.5-flash__2b__base (40, 3072)
+2026-12-14T00:26:05 embed entE2__gemini-2.5-flash__2b__base (40, 3072)
+2026-12-14T00:26:07 embed entE1__gemini-2.5-flash__2b__ctx (40, 3072)
+2026-12-14T00:26:10 embed entE2__gemini-2.5-flash__2b__ctx (40, 3072)
+2026-12-14T00:26:14 embed entE1__gemini-2.5-flash__2c__base (40, 3072)
+2026-12-14T00:26:17 embed entE2__gemini-2.5-flash__2c__base (40, 3072)
+2026-12-14T00:26:19 embed entE1__gemini-2.5-flash__2c__ctx (40, 3072)
+2026-12-14T00:26:21 embed entE2__gemini-2.5-flash__2c__ctx (40, 3072)
+2026-12-14T00:26:23 embed entE1__gemini-2.5-flash__3__C1 (40, 3072)
+2026-12-14T00:26:25 embed entE1__gemini-2.5-flash__3__C2 (40, 3072)
+2026-12-14T00:26:28 embed entE1__gemini-2.5-flash__3__C3 (40, 3072)
+2026-12-14T00:26:30 embed entE1__gemini-2.5-flash__3__C4 (40, 3072)
+2026-12-14T00:26:32 embed resp__gemini-3.5-flash-lite__3__C5 (40, 3072)
+2026-12-14T00:26:35 embed entE1__gemini-3.5-flash-lite__3__C5 (40, 3072)
+2026-12-14T00:26:38 embed resp__gemini-3.5-flash-lite__3__C6 (40, 3072)
+2026-12-14T00:26:41 embed entE1__gemini-3.5-flash-lite__3__C6 (40, 3072)
+2026-12-14T00:26:44 embed resp__gemini-3.5-flash-lite__3__C7 (40, 3072)
+2026-12-14T00:26:47 embed entE1__gemini-3.5-flash-lite__3__C7 (40, 3072)
+2026-12-14T00:26:50 embed resp__gemini-3.5-flash-lite__1a__base (40, 3072)
+2026-12-14T00:26:53 embed entE1__gemini-3.5-flash-lite__1a__base (40, 3072)
+2026-12-14T00:26:55 embed entE2__gemini-3.5-flash-lite__1a__base (40, 3072)
+2026-12-14T00:26:58 embed resp__gemini-3.5-flash-lite__1a__ctx (40, 3072)
+2026-12-14T00:27:01 embed entE1__gemini-3.5-flash-lite__1a__ctx (40, 3072)
+2026-12-14T00:27:04 embed entE2__gemini-3.5-flash-lite__1a__ctx (40, 3072)
+2026-12-14T00:27:06 embed resp__gemini-3.5-flash-lite__1b__base (40, 3072)
+2026-12-14T00:27:09 embed entE1__gemini-3.5-flash-lite__1b__base (40, 3072)
+2026-12-14T00:27:13 embed entE2__gemini-3.5-flash-lite__1b__base (40, 3072)
+2026-12-14T00:27:16 embed resp__gemini-3.5-flash-lite__1b__ctx (40, 3072)
+2026-12-14T00:27:18 embed entE1__gemini-3.5-flash-lite__1b__ctx (40, 3072)
+2026-12-14T00:27:21 embed entE2__gemini-3.5-flash-lite__1b__ctx (40, 3072)
+2026-12-14T00:27:24 embed resp__gemini-3.5-flash-lite__1c__base (40, 3072)
+2026-12-14T00:27:26 embed entE1__gemini-3.5-flash-lite__1c__base (40, 3072)
+2026-12-14T00:27:29 embed entE2__gemini-3.5-flash-lite__1c__base (40, 3072)
+2026-12-14T00:27:32 embed resp__gemini-3.5-flash-lite__1c__ctx (40, 3072)
+2026-12-14T00:27:35 embed entE1__gemini-3.5-flash-lite__1c__ctx (40, 3072)
+2026-12-14T00:27:35 gen gemma-4-31b-it 2c__ctx 40
+2026-12-14T00:27:38 embed entE2__gemini-3.5-flash-lite__1c__ctx (40, 3072)
+2026-12-14T00:27:41 embed resp__gemini-3.5-flash-lite__2a__base (40, 3072)
+2026-12-14T00:27:44 embed entE1__gemini-3.5-flash-lite__2a__base (40, 3072)
+2026-12-14T00:27:47 embed entE2__gemini-3.5-flash-lite__2a__base (40, 3072)
+2026-12-14T00:27:50 embed resp__gemini-3.5-flash-lite__2a__ctx (40, 3072)
+2026-12-14T00:27:53 embed entE1__gemini-3.5-flash-lite__2a__ctx (40, 3072)
+2026-12-14T00:27:55 embed entE2__gemini-3.5-flash-lite__2a__ctx (40, 3072)
+2026-12-14T00:27:59 embed resp__gemini-3.5-flash-lite__2b__base (40, 3072)
+2026-12-14T00:28:02 embed entE1__gemini-3.5-flash-lite__2b__base (40, 3072)
+2026-12-14T00:28:05 embed entE2__gemini-3.5-flash-lite__2b__base (40, 3072)
+2026-12-14T00:28:08 embed resp__gemini-3.5-flash-lite__2b__ctx (40, 3072)
+2026-12-14T00:28:11 embed entE1__gemini-3.5-flash-lite__2b__ctx (40, 3072)
+2026-12-14T00:28:14 embed entE2__gemini-3.5-flash-lite__2b__ctx (40, 3072)
+2026-12-14T00:28:17 embed resp__gemini-3.5-flash-lite__2c__base (40, 3072)
+2026-12-14T00:28:20 embed entE1__gemini-3.5-flash-lite__2c__base (40, 3072)
+2026-12-14T00:28:23 embed entE2__gemini-3.5-flash-lite__2c__base (40, 3072)
+2026-12-14T00:28:27 embed resp__gemini-3.5-flash-lite__2c__ctx (40, 3072)
+2026-12-14T00:28:30 embed entE1__gemini-3.5-flash-lite__2c__ctx (40, 3072)
+2026-12-14T00:28:33 embed entE2__gemini-3.5-flash-lite__2c__ctx (40, 3072)
+2026-12-14T00:28:37 embed resp__gemini-3.5-flash-lite__3__C1 (40, 3072)
+2026-12-14T00:28:39 embed entE1__gemini-3.5-flash-lite__3__C1 (40, 3072)
+2026-12-14T00:28:43 embed resp__gemini-3.5-flash-lite__3__C2 (40, 3072)
+2026-12-14T00:28:47 embed entE1__gemini-3.5-flash-lite__3__C2 (40, 3072)
+2026-12-14T00:28:50 embed resp__gemini-3.5-flash-lite__3__C3 (40, 3072)
+2026-12-14T00:28:52 embed entE1__gemini-3.5-flash-lite__3__C3 (40, 3072)
+2026-12-14T00:28:56 embed resp__gemini-3.5-flash-lite__3__C4 (40, 3072)
+2026-12-14T00:28:59 embed entE1__gemini-3.5-flash-lite__3__C4 (40, 3072)
+2026-12-14T00:29:02 embed resp__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T00:29:05 embed entE1__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T00:29:08 embed entE2__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T00:29:12 embed resp__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T00:29:15 embed entE1__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T00:29:18 embed entE2__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T00:29:21 embed resp__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T00:29:25 embed entE1__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T00:29:28 embed entE2__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T00:29:31 embed resp__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T00:29:35 embed entE1__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T00:29:38 embed entE2__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T00:29:43 embed resp__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T00:29:46 embed entE1__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T00:29:50 embed entE2__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T00:29:53 embed resp__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T00:29:57 embed entE1__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T00:30:00 embed entE2__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T00:30:03 embed resp__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T00:30:06 embed entE1__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T00:30:10 embed entE2__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T00:30:13 embed resp__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T00:30:16 embed entE1__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T00:30:20 embed entE2__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T00:30:22 gen gemma-4-31b-it 3__C1 40
+2026-12-14T00:30:23 embed resp__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T00:30:27 embed entE1__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T00:30:30 embed entE2__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T00:30:34 embed resp__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T00:30:38 embed entE1__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T00:30:42 embed entE2__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T00:30:46 embed resp__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T00:30:49 embed entE1__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T00:30:53 embed entE2__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T00:30:57 embed resp__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T00:31:01 embed entE1__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T00:31:05 embed entE2__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T00:31:10 embed resp__claude-sonnet-5-5__3__C1 (40, 3072)
+2026-12-14T00:31:14 embed entE1__claude-sonnet-5-5__3__C1 (40, 3072)
+2026-12-14T00:31:17 embed resp__claude-sonnet-5-5__3__C2 (40, 3072)
+2026-12-14T00:31:21 embed entE1__claude-sonnet-5-5__3__C2 (40, 3072)
+2026-12-14T00:31:26 embed resp__claude-sonnet-5-5__3__C3 (40, 3072)
+2026-12-14T00:31:30 embed entE1__claude-sonnet-5-5__3__C3 (40, 3072)
+2026-12-14T00:31:33 embed resp__claude-sonnet-5-5__3__C4 (40, 3072)
+2026-12-14T00:31:38 embed entE1__claude-sonnet-5-5__3__C4 (40, 3072)
+2026-12-14T00:31:42 embed resp__claude-sonnet-5-5__3__C5 (40, 3072)
+2026-12-14T00:31:46 embed entE1__claude-sonnet-5-5__3__C5 (40, 3072)
+2026-12-14T00:31:50 embed resp__claude-sonnet-5-5__3__C6 (40, 3072)
+2026-12-14T00:31:55 embed entE1__claude-sonnet-5-5__3__C6 (40, 3072)
+2026-12-14T00:31:59 embed resp__claude-sonnet-5-5__3__C7 (40, 3072)
+2026-12-14T00:32:03 embed entE1__claude-sonnet-5-5__3__C7 (40, 3072)
+2026-12-14T00:32:03 === done embed
+2026-12-14T00:40:30 gen gemma-4-31b-it 3__C2 40
+2026-12-14T00:41:07 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:09 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:10 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:10 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:11 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:13 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:15 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:17 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:17 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:18 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:19 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:19 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:19 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:21 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:21 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:22 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:23 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:23 retry 4 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:41:23 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:42:49 gen gemma-4-31b-it 3__C3 40
+2026-12-14T00:44:35 gen gemma-4-31b-it 3__C4 40
+2026-12-14T00:45:13 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:13 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:14 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:14 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:17 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:17 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:18 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:20 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:20 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:21 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:21 retry 4 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:22 retry 1 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:22 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:23 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:23 retry 3 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:23 retry 2 RuntimeError 429 {
+  "error": {
+    "code": 429,
+    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this er
+2026-12-14T00:45:40 gen gemma-4-31b-it 3__C5 40
+2026-12-14T00:47:45 gen gemma-4-31b-it 3__C6 40
+2026-12-14T00:49:25 gen gemma-4-31b-it 3__C7 40
+2026-12-14T00:49:25 === done gen:gemma-4-31b-it
+2026-12-14T00:49:25 === stage ext:gemma-4-31b-it
+2026-12-14T00:49:29 ext gemini newdata/ext_gemma-4-31b-it.json 1a__base
+2026-12-14T00:49:33 ext gemini newdata/ext_gemma-4-31b-it.json 1a__ctx
+2026-12-14T00:49:37 ext gemini newdata/ext_gemma-4-31b-it.json 1b__base
+2026-12-14T00:49:40 ext gemini newdata/ext_gemma-4-31b-it.json 1b__ctx
+2026-12-14T00:49:44 ext gemini newdata/ext_gemma-4-31b-it.json 1c__base
+2026-12-14T00:49:47 ext gemini newdata/ext_gemma-4-31b-it.json 1c__ctx
+2026-12-14T00:49:51 ext gemini newdata/ext_gemma-4-31b-it.json 2a__base
+2026-12-14T00:49:55 ext gemini newdata/ext_gemma-4-31b-it.json 2a__ctx
+2026-12-14T00:49:58 ext gemini newdata/ext_gemma-4-31b-it.json 2b__base
+2026-12-14T00:50:02 ext gemini newdata/ext_gemma-4-31b-it.json 2b__ctx
+2026-12-14T00:50:06 ext gemini newdata/ext_gemma-4-31b-it.json 2c__base
+2026-12-14T00:50:10 ext gemini newdata/ext_gemma-4-31b-it.json 2c__ctx
+2026-12-14T00:50:14 ext gemini newdata/ext_gemma-4-31b-it.json 3__C1
+2026-12-14T00:50:17 ext gemini newdata/ext_gemma-4-31b-it.json 3__C2
+2026-12-14T00:50:22 ext gemini newdata/ext_gemma-4-31b-it.json 3__C3
+2026-12-14T00:50:25 ext gemini newdata/ext_gemma-4-31b-it.json 3__C4
+2026-12-14T00:50:29 ext gemini newdata/ext_gemma-4-31b-it.json 3__C5
+2026-12-14T00:50:32 ext gemini newdata/ext_gemma-4-31b-it.json 3__C6
+2026-12-14T00:50:36 ext gemini newdata/ext_gemma-4-31b-it.json 3__C7
+2026-12-14T00:50:36 === done ext:gemma-4-31b-it
+2026-12-14T00:50:51 === stage embed
+2026-12-14T00:50:52 continuity cos [0.9999210238456726, 0.9999229907989502, 0.9999459981918335, 0.999925971031189, 0.9999369978904724, 0.99993497133255, 0.9999539852142334, 0.9999229907989502]
+2026-12-14T00:50:56 embed resp__gemma-4-31b-it__1a__base (40, 3072)
+2026-12-14T00:51:00 embed entE1__gemma-4-31b-it__1a__base (40, 3072)
+2026-12-14T00:51:05 embed entE2__gemma-4-31b-it__1a__base (40, 3072)
+2026-12-14T00:51:09 embed resp__gemma-4-31b-it__1a__ctx (40, 3072)
+2026-12-14T00:51:13 embed entE1__gemma-4-31b-it__1a__ctx (40, 3072)
+2026-12-14T00:51:17 embed entE2__gemma-4-31b-it__1a__ctx (40, 3072)
+2026-12-14T00:51:21 embed resp__gemma-4-31b-it__1b__base (40, 3072)
+2026-12-14T00:51:25 embed entE1__gemma-4-31b-it__1b__base (40, 3072)
+2026-12-14T00:51:29 embed entE2__gemma-4-31b-it__1b__base (40, 3072)
+2026-12-14T00:51:34 embed resp__gemma-4-31b-it__1b__ctx (40, 3072)
+2026-12-14T00:51:37 embed entE1__gemma-4-31b-it__1b__ctx (40, 3072)
+2026-12-14T00:51:42 embed entE2__gemma-4-31b-it__1b__ctx (40, 3072)
+2026-12-14T00:51:46 embed resp__gemma-4-31b-it__1c__base (40, 3072)
+2026-12-14T00:51:50 embed entE1__gemma-4-31b-it__1c__base (40, 3072)
+2026-12-14T00:51:54 embed entE2__gemma-4-31b-it__1c__base (40, 3072)
+2026-12-14T00:51:58 embed resp__gemma-4-31b-it__1c__ctx (40, 3072)
+2026-12-14T00:52:02 embed entE1__gemma-4-31b-it__1c__ctx (40, 3072)
+2026-12-14T00:52:07 embed entE2__gemma-4-31b-it__1c__ctx (40, 3072)
+2026-12-14T00:52:11 embed resp__gemma-4-31b-it__2a__base (40, 3072)
+2026-12-14T00:52:15 embed entE1__gemma-4-31b-it__2a__base (40, 3072)
+2026-12-14T00:52:20 embed entE2__gemma-4-31b-it__2a__base (40, 3072)
+2026-12-14T00:52:24 embed resp__gemma-4-31b-it__2a__ctx (40, 3072)
+2026-12-14T00:52:28 embed entE1__gemma-4-31b-it__2a__ctx (40, 3072)
+2026-12-14T00:52:33 embed entE2__gemma-4-31b-it__2a__ctx (40, 3072)
+2026-12-14T00:52:37 embed resp__gemma-4-31b-it__2b__base (40, 3072)
+2026-12-14T00:52:41 embed entE1__gemma-4-31b-it__2b__base (40, 3072)
+2026-12-14T00:52:45 embed entE2__gemma-4-31b-it__2b__base (40, 3072)
+2026-12-14T00:52:50 embed resp__gemma-4-31b-it__2b__ctx (40, 3072)
+2026-12-14T00:52:55 embed entE1__gemma-4-31b-it__2b__ctx (40, 3072)
+2026-12-14T00:52:59 embed entE2__gemma-4-31b-it__2b__ctx (40, 3072)
+2026-12-14T00:53:03 embed resp__gemma-4-31b-it__2c__base (40, 3072)
+2026-12-14T00:53:08 embed entE1__gemma-4-31b-it__2c__base (40, 3072)
+2026-12-14T00:53:12 embed entE2__gemma-4-31b-it__2c__base (40, 3072)
+2026-12-14T00:53:17 embed resp__gemma-4-31b-it__2c__ctx (40, 3072)
+2026-12-14T00:53:21 embed entE1__gemma-4-31b-it__2c__ctx (40, 3072)
+2026-12-14T00:53:26 embed entE2__gemma-4-31b-it__2c__ctx (40, 3072)
+2026-12-14T00:53:31 embed resp__gemma-4-31b-it__3__C1 (40, 3072)
+2026-12-14T00:53:35 embed entE1__gemma-4-31b-it__3__C1 (40, 3072)
+2026-12-14T00:53:40 embed resp__gemma-4-31b-it__3__C2 (40, 3072)
+2026-12-14T00:53:44 embed entE1__gemma-4-31b-it__3__C2 (40, 3072)
+2026-12-14T00:53:48 embed resp__gemma-4-31b-it__3__C3 (40, 3072)
+2026-12-14T00:53:54 embed entE1__gemma-4-31b-it__3__C3 (40, 3072)
+2026-12-14T00:53:58 embed resp__gemma-4-31b-it__3__C4 (40, 3072)
+2026-12-14T00:54:02 embed entE1__gemma-4-31b-it__3__C4 (40, 3072)
+2026-12-14T00:54:07 embed resp__gemma-4-31b-it__3__C5 (40, 3072)
+2026-12-14T00:54:12 embed entE1__gemma-4-31b-it__3__C5 (40, 3072)
+2026-12-14T00:54:17 embed resp__gemma-4-31b-it__3__C6 (40, 3072)
+2026-12-14T00:54:22 embed entE1__gemma-4-31b-it__3__C6 (40, 3072)
+2026-12-14T00:54:26 embed resp__gemma-4-31b-it__3__C7 (40, 3072)
+2026-12-14T00:54:31 embed entE1__gemma-4-31b-it__3__C7 (40, 3072)
+2026-12-14T00:54:31 === done embed
+2026-12-14T01:02:09 === stage gen:claude-sonnet-5-5
+2026-12-14T01:02:27 gen claude-sonnet-5-5 1a__base 40
+2026-12-14T01:03:26 gen claude-sonnet-5-5 1a__ctx 40
+2026-12-14T01:03:51 gen claude-sonnet-5-5 1b__base 40
+2026-12-14T01:05:07 gen claude-sonnet-5-5 1b__ctx 40
+2026-12-14T01:05:33 gen claude-sonnet-5-5 1c__base 40
+2026-12-14T01:06:38 gen claude-sonnet-5-5 1c__ctx 40
+2026-12-14T01:07:11 gen claude-sonnet-5-5 2a__base 40
+2026-12-14T01:07:59 gen claude-sonnet-5-5 2a__ctx 40
+2026-12-14T01:08:38 gen claude-sonnet-5-5 2b__base 40
+2026-12-14T01:09:23 gen claude-sonnet-5-5 2b__ctx 40
+2026-12-14T01:09:55 gen claude-sonnet-5-5 2c__base 40
+2026-12-14T01:10:42 gen claude-sonnet-5-5 2c__ctx 40
+2026-12-14T01:11:45 gen claude-sonnet-5-5 3__C1 40
+2026-12-14T01:13:41 gen claude-sonnet-5-5 3__C2 40
+2026-12-14T01:14:30 gen claude-sonnet-5-5 3__C3 40
+2026-12-14T01:15:28 gen claude-sonnet-5-5 3__C4 40
+2026-12-14T01:16:18 gen claude-sonnet-5-5 3__C5 40
+2026-12-14T01:17:11 gen claude-sonnet-5-5 3__C6 40
+2026-12-14T01:17:53 gen claude-sonnet-5-5 3__C7 40
+2026-12-14T01:17:53 === done gen:claude-sonnet-5-5
+2026-12-14T01:17:53 === stage ext:claude-sonnet-5-5
+2026-12-14T01:17:58 ext gemini newdata/ext_claude-sonnet-5-5.json 1a__base
+2026-12-14T01:18:01 ext gemini newdata/ext_claude-sonnet-5-5.json 1a__ctx
+2026-12-14T01:18:05 ext gemini newdata/ext_claude-sonnet-5-5.json 1b__base
+2026-12-14T01:18:09 ext gemini newdata/ext_claude-sonnet-5-5.json 1b__ctx
+2026-12-14T01:18:12 ext gemini newdata/ext_claude-sonnet-5-5.json 1c__base
+2026-12-14T01:18:15 ext gemini newdata/ext_claude-sonnet-5-5.json 1c__ctx
+2026-12-14T01:18:20 ext gemini newdata/ext_claude-sonnet-5-5.json 2a__base
+2026-12-14T01:18:24 ext gemini newdata/ext_claude-sonnet-5-5.json 2a__ctx
+2026-12-14T01:18:30 ext gemini newdata/ext_claude-sonnet-5-5.json 2b__base
+2026-12-14T01:18:35 ext gemini newdata/ext_claude-sonnet-5-5.json 2b__ctx
+2026-12-14T01:18:39 ext gemini newdata/ext_claude-sonnet-5-5.json 2c__base
+2026-12-14T01:18:43 ext gemini newdata/ext_claude-sonnet-5-5.json 2c__ctx
+2026-12-14T01:18:46 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C1
+2026-12-14T01:18:50 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C2
+2026-12-14T01:18:53 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C3
+2026-12-14T01:18:57 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C4
+2026-12-14T01:19:01 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C5
+2026-12-14T01:19:05 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C6
+2026-12-14T01:19:09 ext gemini newdata/ext_claude-sonnet-5-5.json 3__C7
+2026-12-14T01:19:09 === done ext:claude-sonnet-5-5
+2026-12-14T01:19:09 === stage embed
+2026-12-14T01:19:09 continuity cos [0.9999210238456726, 0.9999229907989502, 0.9999459981918335, 0.999925971031189, 0.9999369978904724, 0.99993497133255, 0.9999539852142334, 0.9999229907989502]
+2026-12-14T01:19:13 embed resp__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T01:19:17 embed entE1__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T01:19:21 embed entE2__claude-sonnet-5-5__1a__base (40, 3072)
+2026-12-14T01:19:26 embed resp__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T01:19:29 embed entE1__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T01:19:33 embed entE2__claude-sonnet-5-5__1a__ctx (40, 3072)
+2026-12-14T01:19:37 embed resp__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T01:19:41 embed entE1__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T01:19:46 embed entE2__claude-sonnet-5-5__1b__base (40, 3072)
+2026-12-14T01:19:50 embed resp__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T01:19:54 embed entE1__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T01:19:58 embed entE2__claude-sonnet-5-5__1b__ctx (40, 3072)
+2026-12-14T01:20:02 embed resp__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T01:20:06 embed entE1__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T01:20:10 embed entE2__claude-sonnet-5-5__1c__base (40, 3072)
+2026-12-14T01:20:14 embed resp__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T01:20:19 embed entE1__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T01:20:23 embed entE2__claude-sonnet-5-5__1c__ctx (40, 3072)
+2026-12-14T01:20:26 embed resp__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T01:20:31 embed entE1__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T01:20:35 embed entE2__claude-sonnet-5-5__2a__base (40, 3072)
+2026-12-14T01:20:39 embed resp__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T01:20:43 embed entE1__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T01:20:48 embed entE2__claude-sonnet-5-5__2a__ctx (40, 3072)
+2026-12-14T01:20:52 embed resp__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T01:20:56 embed entE1__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T01:21:01 embed entE2__claude-sonnet-5-5__2b__base (40, 3072)
+2026-12-14T01:21:05 embed resp__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T01:21:09 embed entE1__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T01:21:14 embed entE2__claude-sonnet-5-5__2b__ctx (40, 3072)
+2026-12-14T01:21:18 embed resp__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T01:21:23 embed entE1__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T01:21:27 embed entE2__claude-sonnet-5-5__2c__base (40, 3072)
+2026-12-14T01:21:31 embed resp__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T01:21:36 embed entE1__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T01:21:40 embed entE2__claude-sonnet-5-5__2c__ctx (40, 3072)
+2026-12-14T01:21:44 embed resp__claude-sonnet-5-5__3__C1 (40, 3072)
+2026-12-14T01:21:49 embed entE1__claude-sonnet-5-5__3__C1 (40, 3072)
+2026-12-14T01:21:53 embed resp__claude-sonnet-5-5__3__C2 (40, 3072)
+2026-12-14T01:21:57 embed entE1__claude-sonnet-5-5__3__C2 (40, 3072)
+2026-12-14T01:22:02 embed resp__claude-sonnet-5-5__3__C3 (40, 3072)
+2026-12-14T01:22:06 embed entE1__claude-sonnet-5-5__3__C3 (40, 3072)
+2026-12-14T01:22:11 embed resp__claude-sonnet-5-5__3__C4 (40, 3072)
+2026-12-14T01:22:15 embed entE1__claude-sonnet-5-5__3__C4 (40, 3072)
+2026-12-14T01:22:20 embed resp__claude-sonnet-5-5__3__C5 (40, 3072)
+2026-12-14T01:22:24 embed entE1__claude-sonnet-5-5__3__C5 (40, 3072)
+2026-12-14T01:22:30 embed resp__claude-sonnet-5-5__3__C6 (40, 3072)
+2026-12-14T01:22:34 embed entE1__claude-sonnet-5-5__3__C6 (40, 3072)
+2026-12-14T01:22:38 embed resp__claude-sonnet-5-5__3__C7 (40, 3072)
+2026-12-14T01:22:43 embed entE1__claude-sonnet-5-5__3__C7 (40, 3072)
+2026-12-14T01:22:43 === done embed
