@@ -97,7 +97,7 @@ def pipeline():
     # lower row: entity layer
     box(ax, 3.05, 0.6, 5.2, 1.55, "6  Read the records", "canonical entity families, diversity, self-consistency\n"
         "explicit checks of the stated constraints\n(PREN \u2265 40, prediction intervals, Ex/IP67/4\u201320 mA, mandates)", PINK)
-    arrow(ax, xs[2] + W / 2, y - 0.05, xs[2] + W / 2 - 0.3, 2.25, col=NAVY)
+    arrow(ax, xs[2] + W / 2, y - 0.05, xs[2] + W / 2, 2.2, col=NAVY)
     box(ax, 8.75, 0.6, 2.55, 1.55, "7  Interpret", "how the distribution\nmoved, next to whether\nthe answers satisfy\nthe context", VERM)
     arrow(ax, 8.3, 1.37, 8.7, 1.37)
     arrow(ax, 11.5, 1.37, 11.35, 1.37)
