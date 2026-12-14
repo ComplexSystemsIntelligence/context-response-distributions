@@ -1,0 +1,45 @@
+{
+  "title": "ctxdist: How context shapes LLM recommendations. Method, code, data and results",
+  "upload_type": "software",
+  "description": "<p>Method, Python package, complete data and results for the paper <em>How Context Shapes LLM Recommendations: An Embedding-Based Analysis of Response Distributions</em> (J. Abonyi, B. Nagy, Z. Süle, Journal of Intelligent Information Systems).</p><p>Repeated answers of a language model to the same question form a response cloud in embedding space. The package <code>ctxdist</code> compares the cloud obtained with a bare question to the cloud obtained when context is added: spread and local dispersion, energy-distance and MMD permutation tests with split-half noise floors and bootstrap intervals, entity families and explicit checks of the constraints stated in the context.</p><p>The archive contains the study data organised by generator (<code>data/study.json</code> with the 19 verbatim prompts, schemas and generator configurations; 2 920 raw responses of Gemini 2.5 Flash, Claude Sonnet 5.5, Gemini 3.5 Flash Lite and Gemma 4 31B; structured records; gemini-embedding-001 and bge-small-en-v1.5 embeddings; the collection log), the package with tests, the reproduction notebook, all result tables, the example gallery and the documentation site (https://complexsystemsintelligence.github.io/context-response-distributions/).</p>",
+  "notes": "Code: MIT License. Data: CC BY 4.0. Model outputs are shared for research reproducibility. Supported by the National Research, Development and Innovation Office (NKFIH) of Hungary, grant ADVANCED_26 – 157695, and by the HUN-REN Hungarian Research Network.",
+  "creators": [
+    {
+      "name": "Abonyi, János",
+      "affiliation": "Department of Process Engineering, University of Pannonia; HUN-REN–PE Process Engineering Research Group; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia, Veszprém, Hungary",
+      "orcid": "0000-0001-8593-1493"
+    },
+    {
+      "name": "Nagy, Barna",
+      "affiliation": "HUN-REN–PE Process Engineering Research Group; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia, Veszprém, Hungary"
+    },
+    {
+      "name": "Süle, Zoltán",
+      "affiliation": "Department of Computer Science and Systems Technology, University of Pannonia; Human- and Society-Centered Artificial Intelligence Research Network, University of Pannonia, Veszprém, Hungary"
+    }
+  ],
+  "language": "eng",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "large language models",
+    "prompt context",
+    "response distribution",
+    "embeddings",
+    "energy distance",
+    "permutation test",
+    "engineering recommendations",
+    "LLM evaluation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/ComplexSystemsIntelligence/context-response-distributions",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://complexsystemsintelligence.github.io/context-response-distributions/",
+      "relation": "isDocumentedBy"
+    }
+  ]
+}
